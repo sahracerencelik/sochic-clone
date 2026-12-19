@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "İstanbul • Nişantaşı",
+    "city": "İstanbul",
+    "address": "Işık Caddesi, No. 1 / Nişantaşı"
+  },
+  {
+    "id": 2,
+    "name": "İstanbul • Kadıköy",
+    "city": "İstanbul",
+    "address": "Işık Caddesi, No. 2 / Kadıköy"
+  },
+  {
+    "id": 3,
+    "name": "Ankara • Çankaya",
+    "city": "Ankara",
+    "address": "Işık Caddesi, No. 3 / Çankaya"
+  },
+  {
+    "id": 4,
+    "name": "İzmir • Konak",
+    "city": "İzmir",
+    "address": "Işık Caddesi, No. 4 / Konak"
+  },
+  {
+    "id": 5,
+    "name": "Bursa • Nilüfer",
+    "city": "Bursa",
+    "address": "Işık Caddesi, No. 5 / Nilüfer"
+  },
+  {
+    "id": 6,
+    "name": "Antalya • Muratpaşa",
+    "city": "Antalya",
+    "address": "Işık Caddesi, No. 6 / Muratpaşa"
+  }
+]
