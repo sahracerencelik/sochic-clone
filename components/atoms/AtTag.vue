@@ -1,4 +1,4 @@
-<script setup lang="ts">
-
-</script>
-<template><span class="tag"><slot/></span></template>
+<script setup lang="ts"></script>
+<template>
+  <span class="tag"><slot /></span>
+</template>

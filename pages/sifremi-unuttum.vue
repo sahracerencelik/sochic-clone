@@ -1,4 +1,4 @@
 <script setup lang="ts">
-definePageMeta({layout:'auth',middleware:'guest'})
+definePageMeta({ layout: 'auth', middleware: 'guest' })
 </script>
-<template><AuthForm mode="reset"/></template>
+<template><AuthForm mode="reset" /></template>

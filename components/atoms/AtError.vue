@@ -1,4 +1,6 @@
 <script setup lang="ts">
-defineProps<{message:string}>()
+defineProps<{ message: string }>()
 </script>
-<template><p v-if="message" role="alert" class="error">{{message}}</p></template>
+<template>
+  <p v-if="message" role="alert" class="error">{{ message }}</p>
+</template>
