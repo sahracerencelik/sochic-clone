@@ -1,0 +1,3106 @@
+[
+  {
+    "id": 1,
+    "name": "Liora Yonca Kolye",
+    "category": "kolye",
+    "brand": "Liora",
+    "collection": "liva",
+    "img": 1,
+    "price": 1600,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 2,
+    "name": "Mira Oval Bileklik",
+    "category": "bileklik",
+    "brand": "Mira",
+    "collection": "so-you",
+    "img": 13,
+    "price": 2250,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 3,
+    "name": "Vela Halka Küpe",
+    "category": "kupe",
+    "brand": "Vela",
+    "collection": "florina",
+    "img": 5,
+    "price": 2900,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 4,
+    "name": "Narin Minimal Yüzük",
+    "category": "yuzuk",
+    "brand": "Narin",
+    "collection": "chakra",
+    "img": 9,
+    "price": 3550,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 5,
+    "name": "Elara Oval Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Elara",
+    "collection": "manifest",
+    "img": 13,
+    "price": 4200,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 6,
+    "name": "Luna Yonca Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Luna",
+    "collection": "mozaik",
+    "img": 1,
+    "price": 4850,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 7,
+    "name": "Arven Çiçek Broş",
+    "category": "aksesuar",
+    "brand": "Arven",
+    "collection": "nova",
+    "img": 17,
+    "price": 1450,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "name": "Siena Minimal Altın Yüzük",
+    "category": "altin",
+    "brand": "Siena",
+    "collection": "alanzo",
+    "img": 9,
+    "price": 9600,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 9,
+    "name": "Liora Minimal Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Liora",
+    "collection": "amour",
+    "img": 9,
+    "price": 10250,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 10,
+    "name": "Mira Hilal Charm",
+    "category": "charm",
+    "brand": "Mira",
+    "collection": "pearlshine",
+    "img": 23,
+    "price": 3400,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 11,
+    "name": "Vela Klasik Saat",
+    "category": "saat",
+    "brand": "Vela",
+    "collection": "mini-alfabe",
+    "img": 20,
+    "price": 4050,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 12,
+    "name": "Narin Çiçek Broş",
+    "category": "bros",
+    "brand": "Narin",
+    "collection": "armoni",
+    "img": 17,
+    "price": 4700,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 13,
+    "name": "Narin Kalp Kolye",
+    "category": "kolye",
+    "brand": "Narin",
+    "collection": "bluer",
+    "img": 2,
+    "price": 1300,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 14,
+    "name": "Elara Zincir Bileklik",
+    "category": "bileklik",
+    "brand": "Elara",
+    "collection": "burclar-kusagi",
+    "img": 14,
+    "price": 1950,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 15,
+    "name": "Luna İnci Küpe",
+    "category": "kupe",
+    "brand": "Luna",
+    "collection": "cameo-italiano",
+    "img": 6,
+    "price": 2600,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 16,
+    "name": "Arven Zarif Yüzük",
+    "category": "yuzuk",
+    "brand": "Arven",
+    "collection": "elegance",
+    "img": 10,
+    "price": 3250,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 17,
+    "name": "Siena Zincir Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Siena",
+    "collection": "diamond-collection",
+    "img": 14,
+    "price": 3900,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 18,
+    "name": "Liora Kalp Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Liora",
+    "collection": "derin",
+    "img": 2,
+    "price": 4550,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 19,
+    "name": "Mira Kelebek Broş",
+    "category": "aksesuar",
+    "brand": "Mira",
+    "collection": "gold",
+    "img": 18,
+    "price": 1150,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 20,
+    "name": "Vela Zarif Altın Yüzük",
+    "category": "altin",
+    "brand": "Vela",
+    "collection": "journey-of-flowers",
+    "img": 10,
+    "price": 9300,
+    "discount": 20,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 21,
+    "name": "Narin Zarif Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Narin",
+    "collection": "kadim",
+    "img": 10,
+    "price": 9950,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 22,
+    "name": "Elara Kalp Charm",
+    "category": "charm",
+    "brand": "Elara",
+    "collection": "little-friends",
+    "img": 24,
+    "price": 3100,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 23,
+    "name": "Luna Kadranlı Saat",
+    "category": "saat",
+    "brand": "Luna",
+    "collection": "mozanit",
+    "img": 21,
+    "price": 3750,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 24,
+    "name": "Arven Kelebek Broş",
+    "category": "bros",
+    "brand": "Arven",
+    "collection": "my-story",
+    "img": 18,
+    "price": 4400,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 25,
+    "name": "Arven Tektaş Kolye",
+    "category": "kolye",
+    "brand": "Arven",
+    "collection": "perla",
+    "img": 3,
+    "price": 1000,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 26,
+    "name": "Siena Su Yolu Bileklik",
+    "category": "bileklik",
+    "brand": "Siena",
+    "collection": "petra",
+    "img": 15,
+    "price": 1650,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 27,
+    "name": "Liora Taşlı Küpe",
+    "category": "kupe",
+    "brand": "Liora",
+    "collection": "renkli-taslar",
+    "img": 7,
+    "price": 2300,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 28,
+    "name": "Mira Baget Yüzük",
+    "category": "yuzuk",
+    "brand": "Mira",
+    "collection": "say-my-name",
+    "img": 11,
+    "price": 2950,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 29,
+    "name": "Vela Su Yolu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Vela",
+    "collection": "serenity",
+    "img": 15,
+    "price": 3600,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 30,
+    "name": "Narin Tektaş Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Narin",
+    "collection": "vitality",
+    "img": 3,
+    "price": 4250,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 31,
+    "name": "Elara Yıldız Broş",
+    "category": "aksesuar",
+    "brand": "Elara",
+    "collection": "yakamoz",
+    "img": 19,
+    "price": 4900,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 32,
+    "name": "Luna Baget Altın Yüzük",
+    "category": "altin",
+    "brand": "Luna",
+    "collection": "zodyak",
+    "img": 11,
+    "price": 9000,
+    "discount": 15,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 33,
+    "name": "Arven Baget Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Arven",
+    "collection": "gecenin-isiltisi",
+    "img": 11,
+    "price": 9650,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 34,
+    "name": "Siena Yonca Charm",
+    "category": "charm",
+    "brand": "Siena",
+    "collection": "editorun-secimi",
+    "img": 25,
+    "price": 2800,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 35,
+    "name": "Liora Modern Saat",
+    "category": "saat",
+    "brand": "Liora",
+    "collection": "liva",
+    "img": 22,
+    "price": 3450,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 36,
+    "name": "Mira Yıldız Broş",
+    "category": "bros",
+    "brand": "Mira",
+    "collection": "so-you",
+    "img": 19,
+    "price": 4100,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 37,
+    "name": "Mira İnci Kolye",
+    "category": "kolye",
+    "brand": "Mira",
+    "collection": "florina",
+    "img": 4,
+    "price": 4750,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 38,
+    "name": "Vela Burgu Bileklik",
+    "category": "bileklik",
+    "brand": "Vela",
+    "collection": "chakra",
+    "img": 16,
+    "price": 1350,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 39,
+    "name": "Narin Damla Küpe",
+    "category": "kupe",
+    "brand": "Narin",
+    "collection": "manifest",
+    "img": 8,
+    "price": 2000,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 40,
+    "name": "Elara İnce Yüzük",
+    "category": "yuzuk",
+    "brand": "Elara",
+    "collection": "mozaik",
+    "img": 12,
+    "price": 2650,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 41,
+    "name": "Luna Burgu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Luna",
+    "collection": "nova",
+    "img": 16,
+    "price": 3300,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 42,
+    "name": "Arven İnci Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Arven",
+    "collection": "alanzo",
+    "img": 4,
+    "price": 3950,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 43,
+    "name": "Siena Çiçek Broş",
+    "category": "aksesuar",
+    "brand": "Siena",
+    "collection": "amour",
+    "img": 17,
+    "price": 4600,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 44,
+    "name": "Liora İnce Altın Yüzük",
+    "category": "altin",
+    "brand": "Liora",
+    "collection": "pearlshine",
+    "img": 12,
+    "price": 8700,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 45,
+    "name": "Mira İnce Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Mira",
+    "collection": "mini-alfabe",
+    "img": 12,
+    "price": 9350,
+    "discount": 20,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 46,
+    "name": "Vela Hilal Charm",
+    "category": "charm",
+    "brand": "Vela",
+    "collection": "armoni",
+    "img": 23,
+    "price": 2500,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 47,
+    "name": "Narin Klasik Saat",
+    "category": "saat",
+    "brand": "Narin",
+    "collection": "bluer",
+    "img": 20,
+    "price": 3150,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 48,
+    "name": "Elara Çiçek Broş",
+    "category": "bros",
+    "brand": "Elara",
+    "collection": "burclar-kusagi",
+    "img": 17,
+    "price": 3800,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 49,
+    "name": "Elara Yonca Kolye",
+    "category": "kolye",
+    "brand": "Elara",
+    "collection": "cameo-italiano",
+    "img": 1,
+    "price": 4450,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 50,
+    "name": "Luna Oval Bileklik",
+    "category": "bileklik",
+    "brand": "Luna",
+    "collection": "elegance",
+    "img": 13,
+    "price": 1050,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 51,
+    "name": "Arven Halka Küpe",
+    "category": "kupe",
+    "brand": "Arven",
+    "collection": "diamond-collection",
+    "img": 5,
+    "price": 1700,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 52,
+    "name": "Siena Minimal Yüzük",
+    "category": "yuzuk",
+    "brand": "Siena",
+    "collection": "derin",
+    "img": 9,
+    "price": 2350,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 53,
+    "name": "Liora Oval Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Liora",
+    "collection": "gold",
+    "img": 13,
+    "price": 3000,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 54,
+    "name": "Mira Yonca Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Mira",
+    "collection": "journey-of-flowers",
+    "img": 1,
+    "price": 3650,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 55,
+    "name": "Vela Kelebek Broş",
+    "category": "aksesuar",
+    "brand": "Vela",
+    "collection": "kadim",
+    "img": 18,
+    "price": 4300,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 56,
+    "name": "Narin Minimal Altın Yüzük",
+    "category": "altin",
+    "brand": "Narin",
+    "collection": "little-friends",
+    "img": 9,
+    "price": 12450,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 57,
+    "name": "Elara Minimal Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Elara",
+    "collection": "mozanit",
+    "img": 9,
+    "price": 9050,
+    "discount": 15,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 58,
+    "name": "Luna Kalp Charm",
+    "category": "charm",
+    "brand": "Luna",
+    "collection": "my-story",
+    "img": 24,
+    "price": 2200,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 59,
+    "name": "Arven Kadranlı Saat",
+    "category": "saat",
+    "brand": "Arven",
+    "collection": "perla",
+    "img": 21,
+    "price": 2850,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 60,
+    "name": "Siena Kelebek Broş",
+    "category": "bros",
+    "brand": "Siena",
+    "collection": "petra",
+    "img": 18,
+    "price": 3500,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 61,
+    "name": "Siena Kalp Kolye",
+    "category": "kolye",
+    "brand": "Siena",
+    "collection": "renkli-taslar",
+    "img": 2,
+    "price": 4150,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 62,
+    "name": "Liora Zincir Bileklik",
+    "category": "bileklik",
+    "brand": "Liora",
+    "collection": "say-my-name",
+    "img": 14,
+    "price": 4800,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 63,
+    "name": "Mira İnci Küpe",
+    "category": "kupe",
+    "brand": "Mira",
+    "collection": "serenity",
+    "img": 6,
+    "price": 1400,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 64,
+    "name": "Vela Zarif Yüzük",
+    "category": "yuzuk",
+    "brand": "Vela",
+    "collection": "vitality",
+    "img": 10,
+    "price": 2050,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 65,
+    "name": "Narin Zincir Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Narin",
+    "collection": "yakamoz",
+    "img": 14,
+    "price": 2700,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 66,
+    "name": "Elara Kalp Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Elara",
+    "collection": "zodyak",
+    "img": 2,
+    "price": 3350,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 67,
+    "name": "Luna Yıldız Broş",
+    "category": "aksesuar",
+    "brand": "Luna",
+    "collection": "gecenin-isiltisi",
+    "img": 19,
+    "price": 4000,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 68,
+    "name": "Arven Zarif Altın Yüzük",
+    "category": "altin",
+    "brand": "Arven",
+    "collection": "editorun-secimi",
+    "img": 10,
+    "price": 12150,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 69,
+    "name": "Siena Zarif Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Siena",
+    "collection": "liva",
+    "img": 10,
+    "price": 8750,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 70,
+    "name": "Liora Yonca Charm",
+    "category": "charm",
+    "brand": "Liora",
+    "collection": "so-you",
+    "img": 25,
+    "price": 1900,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 71,
+    "name": "Mira Modern Saat",
+    "category": "saat",
+    "brand": "Mira",
+    "collection": "florina",
+    "img": 22,
+    "price": 2550,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 72,
+    "name": "Vela Yıldız Broş",
+    "category": "bros",
+    "brand": "Vela",
+    "collection": "chakra",
+    "img": 19,
+    "price": 3200,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 73,
+    "name": "Vela Tektaş Kolye",
+    "category": "kolye",
+    "brand": "Vela",
+    "collection": "manifest",
+    "img": 3,
+    "price": 3850,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 74,
+    "name": "Narin Su Yolu Bileklik",
+    "category": "bileklik",
+    "brand": "Narin",
+    "collection": "mozaik",
+    "img": 15,
+    "price": 4500,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 75,
+    "name": "Elara Taşlı Küpe",
+    "category": "kupe",
+    "brand": "Elara",
+    "collection": "nova",
+    "img": 7,
+    "price": 1100,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 76,
+    "name": "Luna Baget Yüzük",
+    "category": "yuzuk",
+    "brand": "Luna",
+    "collection": "alanzo",
+    "img": 11,
+    "price": 1750,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 77,
+    "name": "Arven Su Yolu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Arven",
+    "collection": "amour",
+    "img": 15,
+    "price": 2400,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 78,
+    "name": "Siena Tektaş Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Siena",
+    "collection": "pearlshine",
+    "img": 3,
+    "price": 3050,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 79,
+    "name": "Liora Çiçek Broş",
+    "category": "aksesuar",
+    "brand": "Liora",
+    "collection": "mini-alfabe",
+    "img": 17,
+    "price": 3700,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 80,
+    "name": "Mira Baget Altın Yüzük",
+    "category": "altin",
+    "brand": "Mira",
+    "collection": "armoni",
+    "img": 11,
+    "price": 11850,
+    "discount": 20,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 81,
+    "name": "Vela Baget Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Vela",
+    "collection": "bluer",
+    "img": 11,
+    "price": 8450,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 82,
+    "name": "Narin Hilal Charm",
+    "category": "charm",
+    "brand": "Narin",
+    "collection": "burclar-kusagi",
+    "img": 23,
+    "price": 1600,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 83,
+    "name": "Elara Klasik Saat",
+    "category": "saat",
+    "brand": "Elara",
+    "collection": "cameo-italiano",
+    "img": 20,
+    "price": 2250,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 84,
+    "name": "Luna Çiçek Broş",
+    "category": "bros",
+    "brand": "Luna",
+    "collection": "elegance",
+    "img": 17,
+    "price": 2900,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 85,
+    "name": "Luna İnci Kolye",
+    "category": "kolye",
+    "brand": "Luna",
+    "collection": "diamond-collection",
+    "img": 4,
+    "price": 3550,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 86,
+    "name": "Arven Burgu Bileklik",
+    "category": "bileklik",
+    "brand": "Arven",
+    "collection": "derin",
+    "img": 16,
+    "price": 4200,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 87,
+    "name": "Siena Damla Küpe",
+    "category": "kupe",
+    "brand": "Siena",
+    "collection": "gold",
+    "img": 8,
+    "price": 4850,
+    "discount": 15,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 88,
+    "name": "Liora İnce Yüzük",
+    "category": "yuzuk",
+    "brand": "Liora",
+    "collection": "journey-of-flowers",
+    "img": 12,
+    "price": 1450,
+    "discount": 30,
+    "material": "Gümüş",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 89,
+    "name": "Mira Burgu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Mira",
+    "collection": "kadim",
+    "img": 16,
+    "price": 2100,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 90,
+    "name": "Vela İnci Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Vela",
+    "collection": "little-friends",
+    "img": 4,
+    "price": 2750,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 91,
+    "name": "Narin Kelebek Broş",
+    "category": "aksesuar",
+    "brand": "Narin",
+    "collection": "mozanit",
+    "img": 18,
+    "price": 3400,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 92,
+    "name": "Elara İnce Altın Yüzük",
+    "category": "altin",
+    "brand": "Elara",
+    "collection": "my-story",
+    "img": 12,
+    "price": 11550,
+    "discount": 15,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 93,
+    "name": "Luna İnce Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Luna",
+    "collection": "perla",
+    "img": 12,
+    "price": 12200,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 94,
+    "name": "Arven Kalp Charm",
+    "category": "charm",
+    "brand": "Arven",
+    "collection": "petra",
+    "img": 24,
+    "price": 1300,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 95,
+    "name": "Siena Kadranlı Saat",
+    "category": "saat",
+    "brand": "Siena",
+    "collection": "renkli-taslar",
+    "img": 21,
+    "price": 1950,
+    "discount": 20,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 96,
+    "name": "Liora Kelebek Broş",
+    "category": "bros",
+    "brand": "Liora",
+    "collection": "say-my-name",
+    "img": 18,
+    "price": 2600,
+    "discount": 0,
+    "material": "Gümüş",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 97,
+    "name": "Liora Yonca Kolye",
+    "category": "kolye",
+    "brand": "Liora",
+    "collection": "serenity",
+    "img": 1,
+    "price": 3250,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 98,
+    "name": "Mira Oval Bileklik",
+    "category": "bileklik",
+    "brand": "Mira",
+    "collection": "vitality",
+    "img": 13,
+    "price": 3900,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 99,
+    "name": "Vela Halka Küpe",
+    "category": "kupe",
+    "brand": "Vela",
+    "collection": "yakamoz",
+    "img": 5,
+    "price": 4550,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 100,
+    "name": "Narin Minimal Yüzük",
+    "category": "yuzuk",
+    "brand": "Narin",
+    "collection": "zodyak",
+    "img": 9,
+    "price": 1150,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 101,
+    "name": "Elara Oval Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Elara",
+    "collection": "gecenin-isiltisi",
+    "img": 13,
+    "price": 1800,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 102,
+    "name": "Luna Yonca Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Luna",
+    "collection": "editorun-secimi",
+    "img": 1,
+    "price": 2450,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 103,
+    "name": "Arven Yıldız Broş",
+    "category": "aksesuar",
+    "brand": "Arven",
+    "collection": "liva",
+    "img": 19,
+    "price": 3100,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 104,
+    "name": "Siena Minimal Altın Yüzük",
+    "category": "altin",
+    "brand": "Siena",
+    "collection": "so-you",
+    "img": 9,
+    "price": 11250,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 105,
+    "name": "Liora Minimal Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Liora",
+    "collection": "florina",
+    "img": 9,
+    "price": 11900,
+    "discount": 20,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 106,
+    "name": "Mira Yonca Charm",
+    "category": "charm",
+    "brand": "Mira",
+    "collection": "chakra",
+    "img": 25,
+    "price": 1000,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 107,
+    "name": "Vela Modern Saat",
+    "category": "saat",
+    "brand": "Vela",
+    "collection": "manifest",
+    "img": 22,
+    "price": 1650,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 108,
+    "name": "Narin Yıldız Broş",
+    "category": "bros",
+    "brand": "Narin",
+    "collection": "mozaik",
+    "img": 19,
+    "price": 2300,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 109,
+    "name": "Narin Kalp Kolye",
+    "category": "kolye",
+    "brand": "Narin",
+    "collection": "nova",
+    "img": 2,
+    "price": 2950,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 110,
+    "name": "Elara Zincir Bileklik",
+    "category": "bileklik",
+    "brand": "Elara",
+    "collection": "alanzo",
+    "img": 14,
+    "price": 3600,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 111,
+    "name": "Luna İnci Küpe",
+    "category": "kupe",
+    "brand": "Luna",
+    "collection": "amour",
+    "img": 6,
+    "price": 4250,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 112,
+    "name": "Arven Zarif Yüzük",
+    "category": "yuzuk",
+    "brand": "Arven",
+    "collection": "pearlshine",
+    "img": 10,
+    "price": 4900,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 113,
+    "name": "Siena Zincir Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Siena",
+    "collection": "mini-alfabe",
+    "img": 14,
+    "price": 1500,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 114,
+    "name": "Liora Kalp Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Liora",
+    "collection": "armoni",
+    "img": 2,
+    "price": 2150,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 115,
+    "name": "Mira Çiçek Broş",
+    "category": "aksesuar",
+    "brand": "Mira",
+    "collection": "bluer",
+    "img": 17,
+    "price": 2800,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 116,
+    "name": "Vela Zarif Altın Yüzük",
+    "category": "altin",
+    "brand": "Vela",
+    "collection": "burclar-kusagi",
+    "img": 10,
+    "price": 10950,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 117,
+    "name": "Narin Zarif Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Narin",
+    "collection": "cameo-italiano",
+    "img": 10,
+    "price": 11600,
+    "discount": 15,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 118,
+    "name": "Elara Hilal Charm",
+    "category": "charm",
+    "brand": "Elara",
+    "collection": "elegance",
+    "img": 23,
+    "price": 4750,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 119,
+    "name": "Luna Klasik Saat",
+    "category": "saat",
+    "brand": "Luna",
+    "collection": "diamond-collection",
+    "img": 20,
+    "price": 1350,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 120,
+    "name": "Arven Çiçek Broş",
+    "category": "bros",
+    "brand": "Arven",
+    "collection": "derin",
+    "img": 17,
+    "price": 2000,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 121,
+    "name": "Arven Tektaş Kolye",
+    "category": "kolye",
+    "brand": "Arven",
+    "collection": "gold",
+    "img": 3,
+    "price": 2650,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 122,
+    "name": "Siena Su Yolu Bileklik",
+    "category": "bileklik",
+    "brand": "Siena",
+    "collection": "journey-of-flowers",
+    "img": 15,
+    "price": 3300,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 123,
+    "name": "Liora Taşlı Küpe",
+    "category": "kupe",
+    "brand": "Liora",
+    "collection": "kadim",
+    "img": 7,
+    "price": 3950,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 124,
+    "name": "Mira Baget Yüzük",
+    "category": "yuzuk",
+    "brand": "Mira",
+    "collection": "little-friends",
+    "img": 11,
+    "price": 4600,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 125,
+    "name": "Vela Su Yolu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Vela",
+    "collection": "mozanit",
+    "img": 15,
+    "price": 1200,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 126,
+    "name": "Narin Tektaş Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Narin",
+    "collection": "my-story",
+    "img": 3,
+    "price": 1850,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 127,
+    "name": "Elara Kelebek Broş",
+    "category": "aksesuar",
+    "brand": "Elara",
+    "collection": "perla",
+    "img": 18,
+    "price": 2500,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 128,
+    "name": "Luna Baget Altın Yüzük",
+    "category": "altin",
+    "brand": "Luna",
+    "collection": "petra",
+    "img": 11,
+    "price": 10650,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 129,
+    "name": "Arven Baget Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Arven",
+    "collection": "renkli-taslar",
+    "img": 11,
+    "price": 11300,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 130,
+    "name": "Siena Kalp Charm",
+    "category": "charm",
+    "brand": "Siena",
+    "collection": "say-my-name",
+    "img": 24,
+    "price": 4450,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 131,
+    "name": "Liora Kadranlı Saat",
+    "category": "saat",
+    "brand": "Liora",
+    "collection": "serenity",
+    "img": 21,
+    "price": 1050,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 132,
+    "name": "Mira Kelebek Broş",
+    "category": "bros",
+    "brand": "Mira",
+    "collection": "vitality",
+    "img": 18,
+    "price": 1700,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 133,
+    "name": "Mira İnci Kolye",
+    "category": "kolye",
+    "brand": "Mira",
+    "collection": "yakamoz",
+    "img": 4,
+    "price": 2350,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 134,
+    "name": "Vela Burgu Bileklik",
+    "category": "bileklik",
+    "brand": "Vela",
+    "collection": "zodyak",
+    "img": 16,
+    "price": 3000,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 135,
+    "name": "Narin Damla Küpe",
+    "category": "kupe",
+    "brand": "Narin",
+    "collection": "gecenin-isiltisi",
+    "img": 8,
+    "price": 3650,
+    "discount": 20,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 136,
+    "name": "Elara İnce Yüzük",
+    "category": "yuzuk",
+    "brand": "Elara",
+    "collection": "editorun-secimi",
+    "img": 12,
+    "price": 4300,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 137,
+    "name": "Luna Burgu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Luna",
+    "collection": "liva",
+    "img": 16,
+    "price": 4950,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 138,
+    "name": "Arven İnci Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Arven",
+    "collection": "so-you",
+    "img": 4,
+    "price": 1550,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 139,
+    "name": "Siena Yıldız Broş",
+    "category": "aksesuar",
+    "brand": "Siena",
+    "collection": "florina",
+    "img": 19,
+    "price": 2200,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 140,
+    "name": "Liora İnce Altın Yüzük",
+    "category": "altin",
+    "brand": "Liora",
+    "collection": "chakra",
+    "img": 12,
+    "price": 10350,
+    "discount": 20,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 141,
+    "name": "Mira İnce Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Mira",
+    "collection": "manifest",
+    "img": 12,
+    "price": 11000,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 142,
+    "name": "Vela Yonca Charm",
+    "category": "charm",
+    "brand": "Vela",
+    "collection": "mozaik",
+    "img": 25,
+    "price": 4150,
+    "discount": 15,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 143,
+    "name": "Narin Modern Saat",
+    "category": "saat",
+    "brand": "Narin",
+    "collection": "nova",
+    "img": 22,
+    "price": 4800,
+    "discount": 30,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 144,
+    "name": "Elara Yıldız Broş",
+    "category": "bros",
+    "brand": "Elara",
+    "collection": "alanzo",
+    "img": 19,
+    "price": 1400,
+    "discount": 0,
+    "material": "Rose Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 145,
+    "name": "Elara Yonca Kolye",
+    "category": "kolye",
+    "brand": "Elara",
+    "collection": "amour",
+    "img": 1,
+    "price": 2050,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 146,
+    "name": "Luna Oval Bileklik",
+    "category": "bileklik",
+    "brand": "Luna",
+    "collection": "pearlshine",
+    "img": 13,
+    "price": 2700,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 147,
+    "name": "Arven Halka Küpe",
+    "category": "kupe",
+    "brand": "Arven",
+    "collection": "mini-alfabe",
+    "img": 5,
+    "price": 3350,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 148,
+    "name": "Siena Minimal Yüzük",
+    "category": "yuzuk",
+    "brand": "Siena",
+    "collection": "armoni",
+    "img": 9,
+    "price": 4000,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 149,
+    "name": "Liora Oval Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Liora",
+    "collection": "bluer",
+    "img": 13,
+    "price": 4650,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 150,
+    "name": "Mira Yonca Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Mira",
+    "collection": "burclar-kusagi",
+    "img": 1,
+    "price": 1250,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 151,
+    "name": "Vela Çiçek Broş",
+    "category": "aksesuar",
+    "brand": "Vela",
+    "collection": "cameo-italiano",
+    "img": 17,
+    "price": 1900,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 152,
+    "name": "Narin Minimal Altın Yüzük",
+    "category": "altin",
+    "brand": "Narin",
+    "collection": "elegance",
+    "img": 9,
+    "price": 10050,
+    "discount": 15,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 153,
+    "name": "Elara Minimal Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Elara",
+    "collection": "diamond-collection",
+    "img": 9,
+    "price": 10700,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 154,
+    "name": "Luna Hilal Charm",
+    "category": "charm",
+    "brand": "Luna",
+    "collection": "derin",
+    "img": 23,
+    "price": 3850,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 155,
+    "name": "Arven Klasik Saat",
+    "category": "saat",
+    "brand": "Arven",
+    "collection": "gold",
+    "img": 20,
+    "price": 4500,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 156,
+    "name": "Siena Çiçek Broş",
+    "category": "bros",
+    "brand": "Siena",
+    "collection": "journey-of-flowers",
+    "img": 17,
+    "price": 1100,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 157,
+    "name": "Siena Kalp Kolye",
+    "category": "kolye",
+    "brand": "Siena",
+    "collection": "kadim",
+    "img": 2,
+    "price": 1750,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 158,
+    "name": "Liora Zincir Bileklik",
+    "category": "bileklik",
+    "brand": "Liora",
+    "collection": "little-friends",
+    "img": 14,
+    "price": 2400,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 159,
+    "name": "Mira İnci Küpe",
+    "category": "kupe",
+    "brand": "Mira",
+    "collection": "mozanit",
+    "img": 6,
+    "price": 3050,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 160,
+    "name": "Vela Zarif Yüzük",
+    "category": "yuzuk",
+    "brand": "Vela",
+    "collection": "my-story",
+    "img": 10,
+    "price": 3700,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 161,
+    "name": "Narin Zincir Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Narin",
+    "collection": "perla",
+    "img": 14,
+    "price": 4350,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 162,
+    "name": "Elara Kalp Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Elara",
+    "collection": "petra",
+    "img": 2,
+    "price": 950,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 163,
+    "name": "Luna Kelebek Broş",
+    "category": "aksesuar",
+    "brand": "Luna",
+    "collection": "renkli-taslar",
+    "img": 18,
+    "price": 1600,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 164,
+    "name": "Arven Zarif Altın Yüzük",
+    "category": "altin",
+    "brand": "Arven",
+    "collection": "say-my-name",
+    "img": 10,
+    "price": 9750,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 165,
+    "name": "Siena Zarif Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Siena",
+    "collection": "serenity",
+    "img": 10,
+    "price": 10400,
+    "discount": 20,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 166,
+    "name": "Liora Kalp Charm",
+    "category": "charm",
+    "brand": "Liora",
+    "collection": "vitality",
+    "img": 24,
+    "price": 3550,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 167,
+    "name": "Mira Kadranlı Saat",
+    "category": "saat",
+    "brand": "Mira",
+    "collection": "yakamoz",
+    "img": 21,
+    "price": 4200,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 168,
+    "name": "Vela Kelebek Broş",
+    "category": "bros",
+    "brand": "Vela",
+    "collection": "zodyak",
+    "img": 18,
+    "price": 4850,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 169,
+    "name": "Vela Tektaş Kolye",
+    "category": "kolye",
+    "brand": "Vela",
+    "collection": "gecenin-isiltisi",
+    "img": 3,
+    "price": 1450,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 170,
+    "name": "Narin Su Yolu Bileklik",
+    "category": "bileklik",
+    "brand": "Narin",
+    "collection": "editorun-secimi",
+    "img": 15,
+    "price": 2100,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 171,
+    "name": "Elara Taşlı Küpe",
+    "category": "kupe",
+    "brand": "Elara",
+    "collection": "liva",
+    "img": 7,
+    "price": 2750,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 172,
+    "name": "Luna Baget Yüzük",
+    "category": "yuzuk",
+    "brand": "Luna",
+    "collection": "so-you",
+    "img": 11,
+    "price": 3400,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 173,
+    "name": "Arven Su Yolu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Arven",
+    "collection": "florina",
+    "img": 15,
+    "price": 4050,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 174,
+    "name": "Siena Tektaş Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Siena",
+    "collection": "chakra",
+    "img": 3,
+    "price": 4700,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 175,
+    "name": "Liora Yıldız Broş",
+    "category": "aksesuar",
+    "brand": "Liora",
+    "collection": "manifest",
+    "img": 19,
+    "price": 1300,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 176,
+    "name": "Mira Baget Altın Yüzük",
+    "category": "altin",
+    "brand": "Mira",
+    "collection": "mozaik",
+    "img": 11,
+    "price": 9450,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 177,
+    "name": "Vela Baget Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Vela",
+    "collection": "nova",
+    "img": 11,
+    "price": 10100,
+    "discount": 15,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 178,
+    "name": "Narin Yonca Charm",
+    "category": "charm",
+    "brand": "Narin",
+    "collection": "alanzo",
+    "img": 25,
+    "price": 3250,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 179,
+    "name": "Elara Modern Saat",
+    "category": "saat",
+    "brand": "Elara",
+    "collection": "amour",
+    "img": 22,
+    "price": 3900,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 180,
+    "name": "Luna Yıldız Broş",
+    "category": "bros",
+    "brand": "Luna",
+    "collection": "pearlshine",
+    "img": 19,
+    "price": 4550,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 181,
+    "name": "Luna İnci Kolye",
+    "category": "kolye",
+    "brand": "Luna",
+    "collection": "mini-alfabe",
+    "img": 4,
+    "price": 1150,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 4.5
+  },
+  {
+    "id": 182,
+    "name": "Arven Burgu Bileklik",
+    "category": "bileklik",
+    "brand": "Arven",
+    "collection": "armoni",
+    "img": 16,
+    "price": 1800,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.6
+  },
+  {
+    "id": 183,
+    "name": "Siena Damla Küpe",
+    "category": "kupe",
+    "brand": "Siena",
+    "collection": "bluer",
+    "img": 8,
+    "price": 2450,
+    "discount": 30,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.7
+  },
+  {
+    "id": 184,
+    "name": "Liora İnce Yüzük",
+    "category": "yuzuk",
+    "brand": "Liora",
+    "collection": "burclar-kusagi",
+    "img": 12,
+    "price": 3100,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.8
+  },
+  {
+    "id": 185,
+    "name": "Mira Burgu Erkek Bileklik",
+    "category": "erkek",
+    "brand": "Mira",
+    "collection": "cameo-italiano",
+    "img": 16,
+    "price": 3750,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.9
+  },
+  {
+    "id": 186,
+    "name": "Vela İnci Kolye Seti",
+    "category": "taki-seti",
+    "brand": "Vela",
+    "collection": "elegance",
+    "img": 4,
+    "price": 4400,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "42 cm",
+      "45 cm"
+    ],
+    "rating": 5.0
+  },
+  {
+    "id": 187,
+    "name": "Narin Çiçek Broş",
+    "category": "aksesuar",
+    "brand": "Narin",
+    "collection": "diamond-collection",
+    "img": 17,
+    "price": 1000,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.0
+  },
+  {
+    "id": 188,
+    "name": "Elara İnce Altın Yüzük",
+    "category": "altin",
+    "brand": "Elara",
+    "collection": "derin",
+    "img": 12,
+    "price": 9150,
+    "discount": 30,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.1
+  },
+  {
+    "id": 189,
+    "name": "Luna İnce Pırlanta Yüzük",
+    "category": "pirlanta",
+    "brand": "Luna",
+    "collection": "gold",
+    "img": 12,
+    "price": 9800,
+    "discount": 0,
+    "material": "14 Ayar Altın",
+    "sizes": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "rating": 4.2
+  },
+  {
+    "id": 190,
+    "name": "Arven Hilal Charm",
+    "category": "charm",
+    "brand": "Arven",
+    "collection": "journey-of-flowers",
+    "img": 23,
+    "price": 2950,
+    "discount": 20,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.3
+  },
+  {
+    "id": 191,
+    "name": "Siena Klasik Saat",
+    "category": "saat",
+    "brand": "Siena",
+    "collection": "kadim",
+    "img": 20,
+    "price": 3600,
+    "discount": 0,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.4
+  },
+  {
+    "id": 192,
+    "name": "Liora Çiçek Broş",
+    "category": "bros",
+    "brand": "Liora",
+    "collection": "little-friends",
+    "img": 17,
+    "price": 4250,
+    "discount": 15,
+    "material": "Altın Kaplama",
+    "sizes": [
+      "Standart"
+    ],
+    "rating": 4.5
+  }
+]
