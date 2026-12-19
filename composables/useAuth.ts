@@ -1,1 +1,1 @@
-export const useAuth=()=>useNuxtApp().$session
+export const useAuth = () => useNuxtApp().$session

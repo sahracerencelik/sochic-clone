@@ -1,1 +1,1 @@
-export const useToast=()=>useUiStore().notify
+export const useToast = () => useUiStore().notify
