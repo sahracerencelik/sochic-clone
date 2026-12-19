@@ -1,1 +1,33 @@
-{"name":"chic-studio","private":true,"type":"module","scripts":{"dev":"concurrently -k \"npm run api\" \"nuxt dev\"","api":"node server-api/index.mjs","build":"nuxt build","generate":"nuxt generate","check":"nuxt typecheck","test":"node --test tests/*.mjs","preview":"concurrently -k \"npm run api\" \"node .output/server/index.mjs\""},"dependencies":{"nuxt":"^3.17.0","vue":"^3.5.0","vue-router":"^4.5.0","@pinia/nuxt":"^0.11.0","pinia":"^3.0.0","lucide-vue-next":"0.468.0","firebase":"^11.8.0","express":"^5.1.0","cors":"^2.8.5","concurrently":"^9.1.0"},"devDependencies":{"typescript":"~5.8.3","vue-tsc":"^2.2.10","prettier":"^3.5.0","@types/node":"^22.0.0"}}
+{
+  "name": "chic-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"npm run api\" \"nuxt dev\"",
+    "api": "node server-api/index.mjs",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "check": "nuxt typecheck",
+    "test": "node --test tests/*.mjs",
+    "preview": "concurrently -k \"npm run api\" \"node .output/server/index.mjs\"",
+    "start": "concurrently -k \"npm run api\" \"npm run build && node .output/server/index.mjs\""
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.0",
+    "concurrently": "^9.1.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase": "^11.8.0",
+    "lucide-vue-next": "0.468.0",
+    "nuxt": "^3.17.0",
+    "pinia": "^3.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "prettier": "^3.5.0",
+    "typescript": "~5.8.3",
+    "vue-tsc": "^2.2.10"
+  }
+}
