@@ -219,10 +219,10 @@ input,
   filter: grayscale(1);
 }
 .preview[data-metal='Rose Kaplama'] img {
-  filter: sepia(0.55) hue-rotate(-33deg) saturate(1.8);
+  filter: sepia(0.16) hue-rotate(-29deg) saturate(1.12);
 }
 .preview[data-metal='Altın Kaplama'] img {
-  filter: sepia(0.65) saturate(1.7);
+  filter: sepia(0.09) saturate(1.08);
 }
 output {
   display: block;
@@ -347,3 +347,4 @@ dialog::backdrop {
     max-width: 190px;
   }
 }
+.preview[data-metal][data-original="true"] img { filter:none }

@@ -175,7 +175,7 @@ function reset() {
             </div>
           </div>
           <div v-else-if="product" class="design">
-            <div class="preview" :data-metal="finish">
+            <div class="preview" :data-metal="finish" :data-original="product.material===finish">
               <div class="engrave" :data-group="family">
                 <AtPicture :id="product.img" :alt="product.name" />
                 <span
