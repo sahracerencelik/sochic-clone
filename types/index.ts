@@ -2,6 +2,10 @@ export interface Product {
   id: number
   name: string
   category: string
+  occasion: string
+  recipient: string
+  model: string
+  tone: string
   brand: string
   collection: string
   img: number

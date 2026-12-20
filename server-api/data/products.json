@@ -13,7 +13,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Yonca",
+    "tone": "Sarı"
   },
   {
     "id": 2,
@@ -28,7 +32,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Oval",
+    "tone": "Sarı"
   },
   {
     "id": 3,
@@ -43,7 +51,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Halka",
+    "tone": "Sarı"
   },
   {
     "id": 4,
@@ -62,7 +74,11 @@
       "16",
       "18"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 5,
@@ -77,7 +93,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Oval",
+    "tone": "Sarı"
   },
   {
     "id": 6,
@@ -93,7 +113,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Yonca",
+    "tone": "Sarı"
   },
   {
     "id": 7,
@@ -108,7 +132,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 8,
@@ -127,7 +155,11 @@
       "16",
       "18"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 9,
@@ -146,7 +178,11 @@
       "16",
       "18"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 10,
@@ -161,7 +197,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Hilal",
+    "tone": "Sarı"
   },
   {
     "id": 11,
@@ -176,7 +216,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Klasik",
+    "tone": "Sarı"
   },
   {
     "id": 12,
@@ -191,7 +235,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 13,
@@ -207,7 +255,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Kalp",
+    "tone": "Sarı"
   },
   {
     "id": 14,
@@ -222,7 +274,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Zincir",
+    "tone": "Sarı"
   },
   {
     "id": 15,
@@ -237,7 +293,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "İnci",
+    "tone": "Sarı"
   },
   {
     "id": 16,
@@ -256,7 +316,11 @@
       "16",
       "18"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 17,
@@ -271,7 +335,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Zincir",
+    "tone": "Sarı"
   },
   {
     "id": 18,
@@ -287,7 +355,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Kalp",
+    "tone": "Sarı"
   },
   {
     "id": 19,
@@ -302,7 +374,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Kelebek",
+    "tone": "Sarı"
   },
   {
     "id": 20,
@@ -321,7 +397,11 @@
       "16",
       "18"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 21,
@@ -340,7 +420,11 @@
       "16",
       "18"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 22,
@@ -355,7 +439,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Kalp",
+    "tone": "Sarı"
   },
   {
     "id": 23,
@@ -370,7 +458,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Kadranlı",
+    "tone": "Sarı"
   },
   {
     "id": 24,
@@ -385,7 +477,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Kelebek",
+    "tone": "Sarı"
   },
   {
     "id": 25,
@@ -401,7 +497,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Tektaş",
+    "tone": "Sarı"
   },
   {
     "id": 26,
@@ -416,7 +516,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Su",
+    "tone": "Sarı"
   },
   {
     "id": 27,
@@ -431,7 +535,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Taşlı",
+    "tone": "Sarı"
   },
   {
     "id": 28,
@@ -450,7 +558,11 @@
       "16",
       "18"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 29,
@@ -465,7 +577,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Su",
+    "tone": "Sarı"
   },
   {
     "id": 30,
@@ -481,7 +597,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Tektaş",
+    "tone": "Sarı"
   },
   {
     "id": 31,
@@ -496,7 +616,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Yıldız",
+    "tone": "Sarı"
   },
   {
     "id": 32,
@@ -515,7 +639,11 @@
       "16",
       "18"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 33,
@@ -534,7 +662,11 @@
       "16",
       "18"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 34,
@@ -549,7 +681,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Yonca",
+    "tone": "Sarı"
   },
   {
     "id": 35,
@@ -564,7 +700,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Modern",
+    "tone": "Sarı"
   },
   {
     "id": 36,
@@ -579,7 +719,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Yıldız",
+    "tone": "Sarı"
   },
   {
     "id": 37,
@@ -595,7 +739,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "İnci",
+    "tone": "Sarı"
   },
   {
     "id": 38,
@@ -610,7 +758,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Burgu",
+    "tone": "Sarı"
   },
   {
     "id": 39,
@@ -625,7 +777,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Damla",
+    "tone": "Sarı"
   },
   {
     "id": 40,
@@ -644,7 +800,11 @@
       "16",
       "18"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 41,
@@ -659,7 +819,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Burgu",
+    "tone": "Sarı"
   },
   {
     "id": 42,
@@ -675,7 +839,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "İnci",
+    "tone": "Sarı"
   },
   {
     "id": 43,
@@ -690,7 +858,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 44,
@@ -709,7 +881,11 @@
       "16",
       "18"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 45,
@@ -728,7 +904,11 @@
       "16",
       "18"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 46,
@@ -743,7 +923,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Hilal",
+    "tone": "Sarı"
   },
   {
     "id": 47,
@@ -758,7 +942,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Klasik",
+    "tone": "Sarı"
   },
   {
     "id": 48,
@@ -773,7 +961,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 49,
@@ -789,7 +981,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Yonca",
+    "tone": "Beyaz"
   },
   {
     "id": 50,
@@ -804,7 +1000,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Oval",
+    "tone": "Beyaz"
   },
   {
     "id": 51,
@@ -819,7 +1019,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Halka",
+    "tone": "Beyaz"
   },
   {
     "id": 52,
@@ -838,7 +1042,11 @@
       "16",
       "18"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Minimal",
+    "tone": "Beyaz"
   },
   {
     "id": 53,
@@ -853,7 +1061,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Oval",
+    "tone": "Beyaz"
   },
   {
     "id": 54,
@@ -869,7 +1081,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Yonca",
+    "tone": "Beyaz"
   },
   {
     "id": 55,
@@ -884,7 +1100,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Kelebek",
+    "tone": "Beyaz"
   },
   {
     "id": 56,
@@ -903,7 +1123,11 @@
       "16",
       "18"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 57,
@@ -922,7 +1146,11 @@
       "16",
       "18"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 58,
@@ -937,7 +1165,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Kalp",
+    "tone": "Beyaz"
   },
   {
     "id": 59,
@@ -952,7 +1184,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Kadranlı",
+    "tone": "Beyaz"
   },
   {
     "id": 60,
@@ -967,7 +1203,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Kelebek",
+    "tone": "Beyaz"
   },
   {
     "id": 61,
@@ -983,7 +1223,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Kalp",
+    "tone": "Beyaz"
   },
   {
     "id": 62,
@@ -998,7 +1242,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Zincir",
+    "tone": "Beyaz"
   },
   {
     "id": 63,
@@ -1013,7 +1261,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "İnci",
+    "tone": "Beyaz"
   },
   {
     "id": 64,
@@ -1032,7 +1284,11 @@
       "16",
       "18"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Zarif",
+    "tone": "Beyaz"
   },
   {
     "id": 65,
@@ -1047,7 +1303,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Zincir",
+    "tone": "Beyaz"
   },
   {
     "id": 66,
@@ -1063,7 +1323,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Kalp",
+    "tone": "Beyaz"
   },
   {
     "id": 67,
@@ -1078,7 +1342,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Yıldız",
+    "tone": "Beyaz"
   },
   {
     "id": 68,
@@ -1097,7 +1365,11 @@
       "16",
       "18"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 69,
@@ -1116,7 +1388,11 @@
       "16",
       "18"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 70,
@@ -1131,7 +1407,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Yonca",
+    "tone": "Beyaz"
   },
   {
     "id": 71,
@@ -1146,7 +1426,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Modern",
+    "tone": "Beyaz"
   },
   {
     "id": 72,
@@ -1161,7 +1445,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Yıldız",
+    "tone": "Beyaz"
   },
   {
     "id": 73,
@@ -1177,7 +1465,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Tektaş",
+    "tone": "Beyaz"
   },
   {
     "id": 74,
@@ -1192,7 +1484,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Su",
+    "tone": "Beyaz"
   },
   {
     "id": 75,
@@ -1207,7 +1503,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Taşlı",
+    "tone": "Beyaz"
   },
   {
     "id": 76,
@@ -1226,7 +1526,11 @@
       "16",
       "18"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Baget",
+    "tone": "Beyaz"
   },
   {
     "id": 77,
@@ -1241,7 +1545,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Su",
+    "tone": "Beyaz"
   },
   {
     "id": 78,
@@ -1257,7 +1565,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Tektaş",
+    "tone": "Beyaz"
   },
   {
     "id": 79,
@@ -1272,7 +1584,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Çiçek",
+    "tone": "Beyaz"
   },
   {
     "id": 80,
@@ -1291,7 +1607,11 @@
       "16",
       "18"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 81,
@@ -1310,7 +1630,11 @@
       "16",
       "18"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 82,
@@ -1325,7 +1649,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Hilal",
+    "tone": "Beyaz"
   },
   {
     "id": 83,
@@ -1340,7 +1668,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Klasik",
+    "tone": "Beyaz"
   },
   {
     "id": 84,
@@ -1355,7 +1687,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Çiçek",
+    "tone": "Beyaz"
   },
   {
     "id": 85,
@@ -1371,7 +1707,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "İnci",
+    "tone": "Beyaz"
   },
   {
     "id": 86,
@@ -1386,7 +1726,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Burgu",
+    "tone": "Beyaz"
   },
   {
     "id": 87,
@@ -1401,7 +1745,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Damla",
+    "tone": "Beyaz"
   },
   {
     "id": 88,
@@ -1420,7 +1768,11 @@
       "16",
       "18"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "İnce",
+    "tone": "Beyaz"
   },
   {
     "id": 89,
@@ -1435,7 +1787,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Burgu",
+    "tone": "Beyaz"
   },
   {
     "id": 90,
@@ -1451,7 +1807,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "İnci",
+    "tone": "Beyaz"
   },
   {
     "id": 91,
@@ -1466,7 +1826,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Kelebek",
+    "tone": "Beyaz"
   },
   {
     "id": 92,
@@ -1485,7 +1849,11 @@
       "16",
       "18"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 93,
@@ -1504,7 +1872,11 @@
       "16",
       "18"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 94,
@@ -1519,7 +1891,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Kalp",
+    "tone": "Beyaz"
   },
   {
     "id": 95,
@@ -1534,7 +1910,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Kadranlı",
+    "tone": "Beyaz"
   },
   {
     "id": 96,
@@ -1549,7 +1929,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Kelebek",
+    "tone": "Beyaz"
   },
   {
     "id": 97,
@@ -1565,7 +1949,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Yonca",
+    "tone": "Rose"
   },
   {
     "id": 98,
@@ -1580,7 +1968,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Oval",
+    "tone": "Rose"
   },
   {
     "id": 99,
@@ -1595,7 +1987,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Halka",
+    "tone": "Rose"
   },
   {
     "id": 100,
@@ -1614,7 +2010,11 @@
       "16",
       "18"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Minimal",
+    "tone": "Rose"
   },
   {
     "id": 101,
@@ -1629,7 +2029,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Oval",
+    "tone": "Rose"
   },
   {
     "id": 102,
@@ -1645,7 +2049,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Yonca",
+    "tone": "Rose"
   },
   {
     "id": 103,
@@ -1660,7 +2068,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Yıldız",
+    "tone": "Rose"
   },
   {
     "id": 104,
@@ -1679,7 +2091,11 @@
       "16",
       "18"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 105,
@@ -1698,7 +2114,11 @@
       "16",
       "18"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 106,
@@ -1713,7 +2133,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Yonca",
+    "tone": "Rose"
   },
   {
     "id": 107,
@@ -1728,7 +2152,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Modern",
+    "tone": "Rose"
   },
   {
     "id": 108,
@@ -1743,7 +2171,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Yıldız",
+    "tone": "Rose"
   },
   {
     "id": 109,
@@ -1759,7 +2191,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Kalp",
+    "tone": "Rose"
   },
   {
     "id": 110,
@@ -1774,7 +2210,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Zincir",
+    "tone": "Rose"
   },
   {
     "id": 111,
@@ -1789,7 +2229,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "İnci",
+    "tone": "Rose"
   },
   {
     "id": 112,
@@ -1808,7 +2252,11 @@
       "16",
       "18"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Zarif",
+    "tone": "Rose"
   },
   {
     "id": 113,
@@ -1823,7 +2271,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Zincir",
+    "tone": "Rose"
   },
   {
     "id": 114,
@@ -1839,7 +2291,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Kalp",
+    "tone": "Rose"
   },
   {
     "id": 115,
@@ -1854,7 +2310,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Çiçek",
+    "tone": "Rose"
   },
   {
     "id": 116,
@@ -1873,7 +2333,11 @@
       "16",
       "18"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 117,
@@ -1892,7 +2356,11 @@
       "16",
       "18"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 118,
@@ -1907,7 +2375,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Hilal",
+    "tone": "Rose"
   },
   {
     "id": 119,
@@ -1922,7 +2394,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Klasik",
+    "tone": "Rose"
   },
   {
     "id": 120,
@@ -1937,7 +2413,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Çiçek",
+    "tone": "Rose"
   },
   {
     "id": 121,
@@ -1953,7 +2433,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Tektaş",
+    "tone": "Rose"
   },
   {
     "id": 122,
@@ -1968,7 +2452,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Su",
+    "tone": "Rose"
   },
   {
     "id": 123,
@@ -1983,7 +2471,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Taşlı",
+    "tone": "Rose"
   },
   {
     "id": 124,
@@ -2002,7 +2494,11 @@
       "16",
       "18"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Baget",
+    "tone": "Rose"
   },
   {
     "id": 125,
@@ -2017,7 +2513,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Su",
+    "tone": "Rose"
   },
   {
     "id": 126,
@@ -2033,7 +2533,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Tektaş",
+    "tone": "Rose"
   },
   {
     "id": 127,
@@ -2048,7 +2552,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Kelebek",
+    "tone": "Rose"
   },
   {
     "id": 128,
@@ -2067,7 +2575,11 @@
       "16",
       "18"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 129,
@@ -2086,7 +2598,11 @@
       "16",
       "18"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 130,
@@ -2101,7 +2617,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Kalp",
+    "tone": "Rose"
   },
   {
     "id": 131,
@@ -2116,7 +2636,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Kadranlı",
+    "tone": "Rose"
   },
   {
     "id": 132,
@@ -2131,7 +2655,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Kelebek",
+    "tone": "Rose"
   },
   {
     "id": 133,
@@ -2147,7 +2675,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "İnci",
+    "tone": "Rose"
   },
   {
     "id": 134,
@@ -2162,7 +2694,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Burgu",
+    "tone": "Rose"
   },
   {
     "id": 135,
@@ -2177,7 +2713,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Damla",
+    "tone": "Rose"
   },
   {
     "id": 136,
@@ -2196,7 +2736,11 @@
       "16",
       "18"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "İnce",
+    "tone": "Rose"
   },
   {
     "id": 137,
@@ -2211,7 +2755,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Burgu",
+    "tone": "Rose"
   },
   {
     "id": 138,
@@ -2227,7 +2775,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "İnci",
+    "tone": "Rose"
   },
   {
     "id": 139,
@@ -2242,7 +2794,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Yıldız",
+    "tone": "Rose"
   },
   {
     "id": 140,
@@ -2261,7 +2817,11 @@
       "16",
       "18"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 141,
@@ -2280,7 +2840,11 @@
       "16",
       "18"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 142,
@@ -2295,7 +2859,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Yonca",
+    "tone": "Rose"
   },
   {
     "id": 143,
@@ -2310,7 +2878,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Modern",
+    "tone": "Rose"
   },
   {
     "id": 144,
@@ -2325,7 +2897,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Yıldız",
+    "tone": "Rose"
   },
   {
     "id": 145,
@@ -2341,7 +2917,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Yonca",
+    "tone": "Sarı"
   },
   {
     "id": 146,
@@ -2356,7 +2936,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Oval",
+    "tone": "Sarı"
   },
   {
     "id": 147,
@@ -2371,7 +2955,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Halka",
+    "tone": "Sarı"
   },
   {
     "id": 148,
@@ -2390,7 +2978,11 @@
       "16",
       "18"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 149,
@@ -2405,7 +2997,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Oval",
+    "tone": "Sarı"
   },
   {
     "id": 150,
@@ -2421,7 +3017,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Yonca",
+    "tone": "Sarı"
   },
   {
     "id": 151,
@@ -2436,7 +3036,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 152,
@@ -2455,7 +3059,11 @@
       "16",
       "18"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 153,
@@ -2474,7 +3082,11 @@
       "16",
       "18"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Minimal",
+    "tone": "Sarı"
   },
   {
     "id": 154,
@@ -2489,7 +3101,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Hilal",
+    "tone": "Sarı"
   },
   {
     "id": 155,
@@ -2504,7 +3120,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Klasik",
+    "tone": "Sarı"
   },
   {
     "id": 156,
@@ -2519,7 +3139,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 157,
@@ -2535,7 +3159,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Kalp",
+    "tone": "Sarı"
   },
   {
     "id": 158,
@@ -2550,7 +3178,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Zincir",
+    "tone": "Sarı"
   },
   {
     "id": 159,
@@ -2565,7 +3197,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "İnci",
+    "tone": "Sarı"
   },
   {
     "id": 160,
@@ -2584,7 +3220,11 @@
       "16",
       "18"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 161,
@@ -2599,7 +3239,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Zincir",
+    "tone": "Sarı"
   },
   {
     "id": 162,
@@ -2615,7 +3259,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "Kalp",
+    "tone": "Sarı"
   },
   {
     "id": 163,
@@ -2630,7 +3278,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Kelebek",
+    "tone": "Sarı"
   },
   {
     "id": 164,
@@ -2649,7 +3301,11 @@
       "16",
       "18"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 165,
@@ -2668,7 +3324,11 @@
       "16",
       "18"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "Zarif",
+    "tone": "Sarı"
   },
   {
     "id": 166,
@@ -2683,7 +3343,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Kalp",
+    "tone": "Sarı"
   },
   {
     "id": 167,
@@ -2698,7 +3362,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Kadranlı",
+    "tone": "Sarı"
   },
   {
     "id": 168,
@@ -2713,7 +3381,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Kelebek",
+    "tone": "Sarı"
   },
   {
     "id": 169,
@@ -2729,7 +3401,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yıl dönümü",
+    "recipient": "Sevgiliye",
+    "model": "Tektaş",
+    "tone": "Sarı"
   },
   {
     "id": 170,
@@ -2744,7 +3420,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "Su",
+    "tone": "Sarı"
   },
   {
     "id": 171,
@@ -2759,7 +3439,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Taşlı",
+    "tone": "Sarı"
   },
   {
     "id": 172,
@@ -2778,7 +3462,11 @@
       "16",
       "18"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Mezuniyet",
+    "recipient": "Arkadaşa",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 173,
@@ -2793,7 +3481,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Su",
+    "tone": "Sarı"
   },
   {
     "id": 174,
@@ -2809,7 +3501,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Tektaş",
+    "tone": "Sarı"
   },
   {
     "id": 175,
@@ -2824,7 +3520,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Aileye",
+    "model": "Yıldız",
+    "tone": "Sarı"
   },
   {
     "id": 176,
@@ -2843,7 +3543,11 @@
       "16",
       "18"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 177,
@@ -2862,7 +3566,11 @@
       "16",
       "18"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "Baget",
+    "tone": "Sarı"
   },
   {
     "id": 178,
@@ -2877,7 +3585,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Doğum günü",
+    "recipient": "Kendine",
+    "model": "Yonca",
+    "tone": "Sarı"
   },
   {
     "id": 179,
@@ -2892,7 +3604,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "Modern",
+    "tone": "Sarı"
   },
   {
     "id": 180,
@@ -2907,7 +3623,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Yıldız",
+    "tone": "Sarı"
   },
   {
     "id": 181,
@@ -2923,7 +3643,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Mezuniyet",
+    "recipient": "Kendine",
+    "model": "İnci",
+    "tone": "Sarı"
   },
   {
     "id": 182,
@@ -2938,7 +3662,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.6
+    "rating": 4.6,
+    "occasion": "Mezuniyet",
+    "recipient": "Aileye",
+    "model": "Burgu",
+    "tone": "Sarı"
   },
   {
     "id": 183,
@@ -2953,7 +3681,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.7
+    "rating": 4.7,
+    "occasion": "Yeni yıl",
+    "recipient": "Arkadaşa",
+    "model": "Damla",
+    "tone": "Sarı"
   },
   {
     "id": 184,
@@ -2972,7 +3704,11 @@
       "16",
       "18"
     ],
-    "rating": 4.8
+    "rating": 4.8,
+    "occasion": "Yeni yıl",
+    "recipient": "Sevgiliye",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 185,
@@ -2987,7 +3723,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.9
+    "rating": 4.9,
+    "occasion": "Yeni yıl",
+    "recipient": "Kendine",
+    "model": "Burgu",
+    "tone": "Sarı"
   },
   {
     "id": 186,
@@ -3003,7 +3743,11 @@
       "42 cm",
       "45 cm"
     ],
-    "rating": 5.0
+    "rating": 5.0,
+    "occasion": "Doğum günü",
+    "recipient": "Aileye",
+    "model": "İnci",
+    "tone": "Sarı"
   },
   {
     "id": 187,
@@ -3018,7 +3762,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.0
+    "rating": 4.0,
+    "occasion": "Doğum günü",
+    "recipient": "Arkadaşa",
+    "model": "Çiçek",
+    "tone": "Sarı"
   },
   {
     "id": 188,
@@ -3037,7 +3785,11 @@
       "16",
       "18"
     ],
-    "rating": 4.1
+    "rating": 4.1,
+    "occasion": "Doğum günü",
+    "recipient": "Sevgiliye",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 189,
@@ -3056,7 +3808,11 @@
       "16",
       "18"
     ],
-    "rating": 4.2
+    "rating": 4.2,
+    "occasion": "Yıl dönümü",
+    "recipient": "Kendine",
+    "model": "İnce",
+    "tone": "Sarı"
   },
   {
     "id": 190,
@@ -3071,7 +3827,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.3
+    "rating": 4.3,
+    "occasion": "Yıl dönümü",
+    "recipient": "Aileye",
+    "model": "Hilal",
+    "tone": "Sarı"
   },
   {
     "id": 191,
@@ -3086,7 +3846,11 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.4
+    "rating": 4.4,
+    "occasion": "Yıl dönümü",
+    "recipient": "Arkadaşa",
+    "model": "Klasik",
+    "tone": "Sarı"
   },
   {
     "id": 192,
@@ -3101,6 +3865,10 @@
     "sizes": [
       "Standart"
     ],
-    "rating": 4.5
+    "rating": 4.5,
+    "occasion": "Mezuniyet",
+    "recipient": "Sevgiliye",
+    "model": "Çiçek",
+    "tone": "Sarı"
   }
 ]
