@@ -1,0 +1,255 @@
+.catalog-intro {
+  display: flex;
+  flex-direction: column;
+}
+.catalog-intro .result-head {
+  margin: 4px 0 19px;
+}
+.refine {
+  margin: 0 0 26px;
+  color: #1b1b1b;
+}
+.refine-bar,
+.refine-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 8px;
+}
+.refine .trigger {
+  border: 1px solid #111;
+  gap: 7px;
+  height: 46px;
+  padding: 0 12px;
+  border-radius: 14px;
+  font: 600 14px Arial;
+  white-space: nowrap;
+  background: white;
+  color: #202020;
+}
+.trigger svg:last-child,
+.sheet-row svg {
+  width: 16px;
+  stroke-width: 2.4;
+}
+.refine .trigger.on,
+.refine .trigger:hover {
+  background: #f6f6f6;
+}
+.facet-anchor {
+  position: relative;
+}
+.facet-anchor:has(.facet-card) {
+  z-index: 4;
+}
+.refine .trigger[aria-expanded='true'] {
+  position: relative;
+  z-index: 2;
+  border-bottom-color: white;
+  border-radius: 14px 14px 0 0;
+  background: white;
+}
+.facet-card {
+  position: absolute;
+  top: calc(100% - 1px);
+  left: 0;
+  border: 1px solid #161616;
+  border-radius: 0 13px 13px 13px;
+  padding: 14px 16px 8px;
+  background: white;
+  box-shadow: 0 4px 12px #0002;
+  width: 322px;
+}
+.facet-card.alignEnd {
+  left: auto;
+  right: 0;
+  border-radius: 13px 0 13px 13px;
+}
+.facet-card .facet-choices {
+  max-height: 200px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding-right: 8px;
+}
+.refine .facet-choices label,
+.refine .sheet-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  font: 600 16px/1.3 Arial;
+  text-align: left;
+  min-height: 46px;
+  cursor: pointer;
+  border-bottom: 1px solid #efefef;
+  color: #222;
+  padding: 8px 0;
+}
+.refine .facet-choices label {
+  min-height: 59px;
+}
+.refine .facet-choices label:hover,
+.refine .sheet-row:hover {
+  background: #fafafa;
+}
+.refine input[type='checkbox'] {
+  appearance: none;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  padding: 0;
+  border-radius: 8px;
+  border: 1px solid #333;
+  cursor: pointer;
+  background: white;
+}
+.refine input[type='checkbox']:checked {
+  background: #202020;
+}
+.refine input[type='checkbox']:checked:after {
+  content: '';
+  width: 6px;
+  height: 12px;
+  transform: translateY(-2px) rotate(45deg);
+  border: solid white;
+  border-width: 0 2px 2px 0;
+}
+.refine .actionbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: white;
+  padding: 16px 0;
+  position: sticky;
+  bottom: 0;
+  margin-top: auto;
+}
+.refine .clear {
+  color: #c00;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 7px;
+}
+.show-results {
+  background: #1e1e1e;
+  color: white;
+  border-radius: 8px;
+  padding: 12px 8px;
+  font: 600 14px Georgia;
+  flex: 1;
+  min-height: 41px;
+}
+.show-results:hover {
+  background: #363636;
+  color: white;
+}
+.refine-chips {
+  margin-top: 14px;
+}
+.refine-chips button:not(.clear) {
+  background: #f4f4f4;
+  border-radius: 20px;
+  padding: 6px 12px;
+  gap: 8px;
+}
+.refine-chips svg {
+  width: 14px;
+}
+body:has(.filter-sheet[open]) {
+  overflow: hidden;
+}
+.filter-sheet {
+  margin: 0 0 0 auto;
+  inset: 0;
+  padding: 0;
+  width: min(100%, 410px);
+  height: 100dvh;
+  max-width: 100%;
+  max-height: 100dvh;
+  border: 0;
+  border-radius: 18px 0 0 18px;
+  overscroll-behavior: contain;
+  color: #202020;
+}
+.filter-sheet::backdrop {
+  background: #0008;
+}
+.sheet-inside {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 0 32px;
+}
+.sheet-top {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 75px;
+  border-bottom: 1px solid #eee;
+  font: 24px Georgia;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 1;
+}
+.sheet-top button:last-child,
+.sheet-row svg {
+  margin-left: auto;
+}
+.sheet-inside h3 {
+  font: bold 24px Arial;
+  margin: 16px 0 0;
+}
+.sheet-inside .sort-choice {
+  min-height: 51px;
+}
+.sheet-inside .price-fields {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+.price-fields label {
+  min-width: 0;
+}
+.price-fields input {
+  width: 100%;
+}
+@media (max-width: 720px) {
+  .refine {
+    order: -1;
+    margin: 0 0 19px;
+  }
+  .refine-bar {
+    overflow: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+  }
+  .refine .trigger {
+    flex: none;
+  }
+  .catalog-intro .result-head h1 {
+    font-size: 25px;
+  }
+  .filter-sheet {
+    width: 100%;
+    margin: auto 0 0;
+    height: 80dvh;
+    border-radius: 18px 18px 0 0;
+  }
+  .sheet-top {
+    min-height: 68px;
+  }
+  .sheet-inside {
+    padding: 0 clamp(16px, 7.8vw, 32px);
+  }
+  .refine .actionbar {
+    gap: 6px;
+  }
+  .refine .show-results {
+    font-size: 13px;
+  }
+}

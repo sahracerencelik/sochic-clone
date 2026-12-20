@@ -85,3 +85,38 @@ test('Atölyede her grup için iki model bulunur', async () => {
     ['yuzuk', 'kolye', 'bileklik', 'yuzuk', 'kolye', 'bileklik'],
   );
 });
+test('Aynı filtrede birden fazla seçenek ve farklı filtrelerin kesişimi', async () => {
+  const query = new URLSearchParams({
+    category: 'kolye',
+    length: '45 cm',
+    stoneColor: 'Kırmızı|Mavi',
+    gender: 'Kadın',
+  });
+  const { items, total } = await (await get('products?' + query)).json();
+  assert.equal(total, 3);
+  assert.deepEqual(
+    new Set(items.map((p) => p.stoneColor)),
+    new Set(['Mavi', 'Kırmızı']),
+  );
+  assert.ok(
+    items.every((p) => p.sizes.includes('45 cm') && p.category === 'kolye'),
+  );
+});
+test('Dört sıralama türü, net fiyat ve ekleme sırası', async () => {
+  const list = async (sort) =>
+    (await (await get('products?category=kolye&limit=100&sort=' + sort)).json())
+      .items;
+  const initial = await list('');
+  assert.equal(initial[0].id, 1);
+  assert.deepEqual(
+    (await list('new')).map((p) => p.id),
+    initial.map((p) => p.id).toReversed(),
+  );
+  for (const sort of ['asc', 'desc']) {
+    const prices = (await list(sort)).map((p) => p.price * (100 - p.discount));
+    assert.deepEqual(
+      prices,
+      prices.toSorted((a, b) => (sort === 'asc' ? a - b : b - a)),
+    );
+  }
+});

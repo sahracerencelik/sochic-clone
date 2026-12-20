@@ -11,9 +11,14 @@ with sync_playwright() as w:
         p.wait_for_function("document.querySelector('#__nuxt')?.__vue_app__ != null")
 
     open_path('/kategori/kolye')
-    p.get_by_label('Model', exact=True).select_option('Yonca')
+    p.get_by_role('button', name='Filtrele', exact=True).click()
+    p.locator('.filter-sheet').get_by_text('Model',exact=True).click()
+    p.locator('.filter-sheet').get_by_text('Yonca',exact=True).click()
+    p.locator('.filter-sheet .show-results').click()
     p.wait_for_url('**model=Yonca**')
-    p.get_by_label('Materyal Rengi', exact=True).select_option('Sarı')
+    p.get_by_role('button',name='Materyal Rengi',exact=True).click()
+    p.locator('.facet-card').get_by_text('Sarı',exact=True).click()
+    p.locator('.facet-card .show-results').click()
     expect(p.locator('.tile')).to_have_count(2)
     for title in p.locator('.tile h3').all_text_contents():
         assert 'Yonca' in title, title

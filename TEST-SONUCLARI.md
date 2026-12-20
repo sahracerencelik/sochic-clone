@@ -63,3 +63,7 @@ Aşağıdakiler V2 sonuçlarıdır. V3 için yeniden ölçülmedi.
 - Firebase emülatöründe tests/firebase_demo.py ile üyelik, yorum, sepet, favori, adres, sipariş ve farklı hesapla giriş kontrol edildi. Emülatör ayarı README içinde bulunur.
 - npm run check, npm run generate ve npm run build başarıyla tamamlandı.
 - Mobil Lighthouse 12, localhost:3000 ana sayfası, Chromium, yerel demo. Performans 82, erişilebilirlik 100, iyi uygulamalar 100, SEO 100. LCP 4,4 saniye. İlk performans ölçümü 70 idi. Tek bir laboratuvar çalışmasının puanları diğer cihazlarda değişebilir.
+
+## V3.1 · Sıralama ve filtreleme
+
+Nuxt tip kontrolü, üretim derlemesi, 21 API testi, tests/browser.py, tests/variants.py ve tests/filters.py geçti. Chromium üzerinde 1440 ve 390 pikselde panel, alt seçim, canlı sonuç sayısı, sayfa yenileme, temizleme ve filtreleri koruyarak sıralama kontrol edildi. Gerçek katalogdaki seçenek sayıları veya mobil cihazlar üzerinde birebir eşlik doğrulanmadı.

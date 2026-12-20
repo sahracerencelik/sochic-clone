@@ -6,8 +6,8 @@ const read = (name) =>
     readFileSync(new URL('./data/' + name + '.json', import.meta.url)),
   );
 const app = express(),
-  products = read('products'),
-  navigation=read('navigation'),
+  products = read('products').map(describe),
+  navigation = read('navigation'),
   campaigns = read('campaigns');
 app.use(cors({ origin: /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/ }));
 const norm = (s) =>
@@ -17,43 +17,113 @@ const norm = (s) =>
     .normalize('NFD')
     .replace(/\p{M}/gu, '');
 const price = (p) => (p.price * (100 - p.discount)) / 100;
-function inSection(p,query){
- return !query.tur || navigation[p.category]?.some(g=>g.label===query.tur&&g.images.includes(p.img))
+// Yerel katalogdaki taş ve ürün özellikleri. Aynı modelin kaplama seçenekleri bu bilgileri paylaşır.
+function describe(p) {
+  const stoneGroups = [
+    ['İnci', 'Beyaz', [4, 6, 68, 72, 82, 126, 139]],
+    ['Oniks', 'Siyah', [42, 48, 53, 78]],
+    ['Kaplan Gözü', 'Kahverengi', [79]],
+    ['Turkuaz', 'Mavi', [99, 112, 122]],
+    ['Zümrüt', 'Yeşil', [76, 104, 116, 133]],
+    ['Safir', 'Mavi', [103, 127, 134]],
+    ['Yakut', 'Kırmızı', [102, 124, 128]],
+    ['Ay Taşı', 'Beyaz', [130]],
+    ['Mozanit', 'Beyaz', [9]],
+    [
+      'Zirkon',
+      'Beyaz',
+      [
+        3, 7, 8, 10, 11, 12, 15, 55, 63, 66, 70, 75, 81, 85, 94, 100, 107, 110,
+        121, 125, 129, 140,
+      ],
+    ],
+  ];
+  const [stone, stoneColor] =
+    p.category === 'pirlanta'
+      ? ['Laboratuvar Pırlantası', 'Beyaz']
+      : stoneGroups.find(([, , ids]) => ids.includes(p.img)) || ['Taşsız', ''];
+  const kind =
+    [
+      'Kolye',
+      'Bileklik',
+      'Yüzük',
+      'Küpe',
+      'Tesbih',
+      'Kol Düğmesi',
+      'Takı Seti',
+      'Broş',
+      'Saat',
+      'Charm',
+      'Anahtarlık',
+      'Piercing',
+      'Vücut Zinciri',
+    ].find((t) => p.name.includes(t)) || 'Mücevher Kutusu';
+  const gender =
+    p.category === 'erkek'
+      ? 'Erkek'
+      : p.img === 86
+        ? 'Çocuk'
+        : [80, 84, 20, 21, 22].includes(p.img)
+          ? 'Unisex'
+          : 'Kadın';
+  return {
+    ...p,
+    kind,
+    gender,
+    stone,
+    stoneColor,
+    theme: p.model.includes(kind) ? p.model : p.model + ' ' + kind,
+    length: kind === 'Kolye' ? p.sizes.filter((s) => s !== 'Standart') : [],
+  };
 }
-app.get('/studio',(_,res)=>res.json([87,88,89,90,91,92].map(img=>products.find(p=>p.img===img))));
-function list(req, res) {
-  const {
-    q = '',
-    category,
-    brand,
-    material,
-    collection,
-    campaign,
-    min = 0,
-    max = 1e7,
-    sort,
-    page = '1',
-    limit = '12',
-  } = req.query;
-  if (
-    ![page, limit].every((v) => /^\d+$/.test(v) && +v > 0) ||
-    limit > 200 ||
-    !(+max >= +min)
-  )
-    return res.status(400).json({ error: 'Aralık veya sayfa geçersiz' });
-  const tags = ['occasion', 'recipient', 'tone', 'model'];
-  let rows = products.filter(
+function inSection(p, query) {
+  return (
+    !query.tur ||
+    navigation[p.category]?.some(
+      (g) => g.label === query.tur && g.images.includes(p.img),
+    )
+  );
+}
+app.get('/studio', (_, res) =>
+  res.json(
+    [87, 88, 89, 90, 91, 92].map((img) => products.find((p) => p.img === img)),
+  ),
+);
+const attributes = [
+  'category',
+  'gender',
+  'occasion',
+  'recipient',
+  'collection',
+  'length',
+  'material',
+  'tone',
+  'stone',
+  'stoneColor',
+  'theme',
+  'kind',
+  'model',
+  'brand',
+  'size',
+];
+function values(p, k) {
+  const v = k === 'size' ? p.sizes : p[k];
+  return Array.isArray(v) ? v : [v];
+}
+function matching(query) {
+  const { q = '', campaign, min = 0, max = 1e7 } = query;
+  const terms = attributes
+    .filter((k) => query[k])
+    .map((k) => [k, String(query[k]).split('|')]);
+  const phrase = norm(q).trim();
+  return products.filter(
     (p) =>
-      norm(p.name + ' ' + p.material + ' ' + p.collection).includes(
-        norm(q).trim(),
+      inSection(p, query) &&
+      norm(p.name + ' ' + p.material + ' ' + p.collection).includes(phrase) &&
+      terms.every(([k, wanted]) =>
+        values(p, k).some((v) => wanted.includes(v)),
       ) &&
-      (!category || category === p.category) && inSection(p,req.query) &&
-      tags.every((k) => !req.query[k] || req.query[k] === p[k]) &&
-      (!req.query.size || p.sizes.includes(req.query.size)) &&
-      (!req.query.sale || p.discount > 0) &&
-      (!brand || brand === p.brand) &&
-      (!material || p.material === material) &&
-      (!collection || p.collection === collection) &&
+      (!query.sale || p.discount > 0) &&
       (!campaign ||
         (campaign === 'online-ozel'
           ? p.discount
@@ -62,6 +132,16 @@ function list(req, res) {
       price(p) >= +min &&
       price(p) <= +max,
   );
+}
+function list(req, res) {
+  const { sort, page = '1', limit = '12', min = 0, max = 1e7 } = req.query;
+  if (
+    ![page, limit].every((v) => /^[0-9]+$/.test(v) && +v > 0) ||
+    limit > 200 ||
+    !(+max >= +min)
+  )
+    return res.status(400).json({ error: 'Aralık veya sayfa geçersiz' });
+  const rows = matching(req.query);
   if (sort === 'asc' || sort === 'desc')
     rows.sort((a, b) => (price(a) - price(b)) * (sort === 'asc' ? 1 : -1));
   if (sort === 'new') rows.reverse();
@@ -73,26 +153,14 @@ function list(req, res) {
 }
 const missing = (_, res) => res.status(404).json({ error: 'Kayıt bulunamadı' });
 app.get('/facets', (req, res) => {
-  const rows = products.filter((p) =>
-    inSection(p,req.query)&&['category', 'brand', 'collection'].every(
-      (k) => !req.query[k] || req.query[k] === p[k],
-    ),
-  );
-  const tags = [
-    'occasion',
-    'recipient',
-    'collection',
-    'material',
-    'tone',
-    'model',
-    'brand',
-    'size',
-  ];
+  const rows = matching(req.query);
   res.json(
     Object.fromEntries(
-      tags.map((k) => [
+      attributes.map((k) => [
         k,
-        [...new Set(rows.flatMap((p) => (k === 'size' ? p.sizes : [p[k]])))],
+        [...new Set(rows.flatMap((p) => values(p, k)).filter(Boolean))].sort(
+          (a, b) => a.localeCompare(b, 'tr', { numeric: true }),
+        ),
       ]),
     ),
   );

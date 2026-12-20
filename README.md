@@ -96,3 +96,7 @@ Kişisel Firebase hesabı gerektirmeyen emülatör modu yerel demo ve gerçek bu
 2. İkinci cmd penceresinde proje dizininde `for /f "tokens=1,* delims==" %A in (.env.emulator.example) do set "%A=%B"` çalıştırın. Sonra `npm start` komutunu girin. Bu değişkenler sadece o terminal için geçerlidir.
 3. Chromium'da yeni hesap oluşturun. Otomatik deneme için üçüncü cmd penceresinde aynı for komutunu ve ardından `python tests/firebase_demo.py` çalıştırın. Python ve Playwright kurulumunu TEST-SONUCLARI.md açıklar. Test gerçek Firebase projesi üzerinde çalıştırılmamalıdır.
 4. Emülatör kapatılınca örnek veriler silinebilir. Tüm pencerelerde Ctrl+C ile servisleri kapatıp yeni terminal açarak normal yapılandırmaya dönün.
+
+## V3.1 · Listeleme
+
+Kolye sayfasında Sırala / Filtrele düğmesi ile dört sıralamadan birini seçin. Aynı filtrede seçtiğiniz değerlerden herhangi biriyle eşleşen ürünler gösterilir. Farklı filtreler birlikte uygulanır. Sonuçları Gör ile seçimi kaydedin. Çoklu filtre testini yerel sunucu açıkken python tests/filters.py ile çalıştırabilirsiniz. V3 videosundaki eski filtre ekranının yerini bu sürümde yeni panel aldı.

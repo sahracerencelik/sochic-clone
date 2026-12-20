@@ -35,3 +35,7 @@ Ajanın yaptığı düzeltmeler tabloda listelendi. Öğrencinin kendi inceleme 
 21. Menüleri ayrı model gruplarına bağladım. Erkek bölümünü 20 ürünle yeniledim. Favorilere hesap menüsü ve sayaç ekledim. Atölye için 3 ürün grubu ve 6 model ekledim.
 22. İlk testte taşlı yonca modeli Yonca filtresi dışında kaldı. Model sınıfını düzelttim ve testi tekrarladım. Renk ön izlemesinde doğal kaplamaya eklenen sarı filtreyi kaldırdım.
 23. Tip denetimi, üretim derlemesi, 19 API testi, 454 adres kontrolü, Chromium alışveriş ve atölye testleri geçti. Firebase ve Lighthouse kontrolleri bu turda yinelenmedi. Katalog temsili, tasarım ön izlemesi iki boyutludur. Yeni sunum 4 dakika 24 saniyelik açıklamalı ekran görüntüsü videosudur.
+
+## V3.1 · Sıralama ve filtreleme
+
+Referans kategori arayüzünde dört sıralama seçeneği, tek bir yan panel ve onay kutulu hızlı filtreler gözlemlendi. Yerel katalog bu düzene uyarlandı. Mobilde alttan açılan panel, masaüstünde açılır seçim kutuları kullanılıyor. Taş bilgileri örnek katalog için oluşturuldu. Yeni ürün sırası katalogdaki ekleme sırasına dayanıyor. Fiyat aralığı, ölçü, model, marka ve indirimli ürünler panelde korunuyor. Firebase ayarları değiştirilmedi.

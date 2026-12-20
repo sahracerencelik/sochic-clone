@@ -10,7 +10,6 @@ const titles: Record<string, string> = {
   quick: 'Hızlı Bak',
   address: 'Adres Bilgileri',
   cookies: 'Çerez Ayarları',
-  filter: 'Filtrele',
 };
 function savePrefs() {
   localStorage.setItem('optional', String(allow.value));
@@ -70,8 +69,7 @@ watch(
         v-if="ui.panel === 'search'"
       /><AuthForm mode="login" v-if="ui.panel === 'login'" /><AddressForm
         v-if="ui.panel === 'address'"
-      /><FilterPanel v-if="ui.panel === 'filter'" /><template
-        v-if="ui.panel === 'quick' && ui.product"
+      /><template v-if="ui.panel === 'quick' && ui.product"
         ><AtPicture
           class="quick"
           :id="ui.product.img"
