@@ -28,3 +28,10 @@ Ajanın yaptığı düzeltmeler tabloda listelendi. Öğrencinin kendi inceleme 
 17. Firebase Auth ve Firestore'u iki örnek hesapla emülatörde dene. İlk çalışmada sayfa yenilenince oturum kayboldu. Firebase ve demo yükleme blokları ayrıldı, tekrar kontrolde oturum korundu. Canlı proje testi yapılmadı.
 18. Mobil Lighthouse ölçümünü iyileştir. Küçük görsel sürümleri, ön yükleme, statik sıkıştırma ve daha büyük dokunma hedefleri eklendi. Yerel performans ölçümü 70'ten 82'ye yükseldi.
 19. Karşılaştırma videosu ile raporu güncelle. Yeni 192 saniyelik video ilk sürümün yerini alır ve yerel demo kullanır.
+
+## V3 · 20 Aralık 2026
+
+20. Kullanıcı ortak menüyü, erkek ürünlerini, favorileri ve Do It Yourself ekranını yeniden değerlendirmemi istedi. Referansın kamuya açık vitrinini ve tasarım akışını inceledim. Katalog için özgün takı görselleri hazırladım. Ticari marka dosyaları ve hedef API kullanılmadı.
+21. Menüleri ayrı model gruplarına bağladım. Erkek bölümünü 20 ürünle yeniledim. Favorilere hesap menüsü ve sayaç ekledim. Atölye için 3 ürün grubu ve 6 model ekledim.
+22. İlk testte taşlı yonca modeli Yonca filtresi dışında kaldı. Model sınıfını düzelttim ve testi tekrarladım. Renk ön izlemesinde doğal kaplamaya eklenen sarı filtreyi kaldırdım.
+23. Tip denetimi, üretim derlemesi, 19 API testi, 454 adres kontrolü, Chromium alışveriş ve atölye testleri geçti. Firebase ve Lighthouse kontrolleri bu turda yinelenmedi. Katalog temsili, tasarım ön izlemesi iki boyutludur. Yeni sunum 4 dakika 24 saniyelik açıklamalı ekran görüntüsü videosudur.

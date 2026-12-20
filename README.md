@@ -1,6 +1,6 @@
 # CHIC Atelier | Web Programlama
 
-[So CHIC](https://www.sochic.com/) örnek alındı. Takı kategorileri ölçü seçimi, çoklu filtre, hediye seçkisi ve sepet yönetimini aynı projede çalışmaya elverişli. Özgün marka, yapay zekâ ile üretilen 26 görsel ve kurgusal veriler kullanıldı. Bu bir ders çalışmasıdır. Ticari kullanım ve herkese açık yayın için tasarlanmadı.
+[So CHIC](https://www.sochic.com/) örnek alındı. Takı kategorileri ölçü seçimi, çoklu filtre, hediye seçkisi ve sepet yönetimini aynı projede çalışmaya elverişli. Özgün marka, yapay zekâ ile üretilen görseller ve kurgusal veriler kullanıldı. Bu bir ders çalışmasıdır. Ticari kullanım ve herkese açık yayın için tasarlanmadı.
 
 ## Windows üzerinde açılış
 
@@ -44,7 +44,7 @@ Bağımsız derlemelerde ilk terminalde npm run api başlatın. Diğerinde npm r
 - components/atoms 16 temel parça, molecules 13 bileşim ve organisms 17 etkileşimli bölüm içerir. Örnek zincir AtPrice → ProductPrice → ProductTile → ProductGrid.
 - stores/ altında auth, cart, catalog, favorites ve ui bulunur. composables/ istek, arama beklemesi, başlık, oturum, bildirim, satın alma ve ödeme mantığını paylaşır.
 - middleware/ giriş, misafir ve dolu sepet kontrollerini yapar. types/ veri sözleşmelerini, utils/ gösterim ve bilgi içeriklerini tutar.
-- server-api/index.mjs, data/ altındaki dosyalardan 192 ürün, 12 kategori, 8 marka ve 6 örnek mağaza okur. API tabanı http://127.0.0.1:3001.
+- server-api/index.mjs, data/ altındaki dosyalardan 217 ürün, 12 kategori, 8 marka ve 6 örnek mağaza okur. API tabanı http://127.0.0.1:3001.
 - GET /products, /search, /suggestions, /products/:id, /products/:id/similar, /categories, /brands, /campaigns, /banners, /shops, /shops/:id, /collections, /menu, /facets. Örnek sorgu /search?q=kolye&sort=asc&page=1&limit=12.
 - assets/main.css, assets/storefront.css ve public/img arayüz dosyalarıdır. Kırılımlar 720 ve 1050 px. PLAN.md, AGENTS.md, AI-LOG.md ve RAPOR.md geliştirme belgeleridir.
 
@@ -77,9 +77,16 @@ Gerçek Firebase projesine bağlanılmadı. Bulut erişimi ve kurallar çevrimi�
 Git geçmişi klasördedir. git log --oneline ile inceleyin. Commitler Codex tarafından oluşturulmuştur. Öğrenci katkısını kendi değişikliklerinizle ve gerçek test notlarınızla belgeleyin. Henüz uzak depo oluşturulmadı. Hoca onayı, özel depo erişimi ve kişisel savunma öğrenciye aittir. Demo videosu ayrıca teslim edilir.
 
 
-## V2 ve doğrulama
+## V3 ve doğrulama
 
-Güncel sunum CHIC-Atelier-v2.mp4 dosyasıdır. Süresi 3 dakika 12 saniyedir. Teslim rehberi ayrıca verilir. Test sonuçları TEST-SONUCLARI.md içinde yer alır. V2 sürümünde model, hediye, materyal rengi, ölçü ve indirim filtreleri Express tarafından uygulanır. Renk ve ölçü birlikte sepet satırını belirler.
+Güncel sunum CHIC-Atelier-v3.mp4 dosyasıdır. Süresi 4 dakika 24 saniyedir. Test sonuçları TEST-SONUCLARI.md içinde yer alır. V3 sürümünde model, hediye, materyal rengi, ölçü ve indirim filtreleri Express tarafından uygulanır. Renk ve ölçü birlikte sepet satırını belirler.
+
+### V3 ekranları
+
+- Masaüstünde kategorilerin üzerine gelin. Mobilde adın yanındaki artı düğmesi alt menüyü açar. Adın kendisi kategori listesine gider. Editörün Seçimi bölümünde beş sekme bulunur.
+- Erkek sayfasında 20 ürün bulunur. Deri bileklikleri alt menüden seçin. Bir ürünü kalp simgesiyle kaydedin ve üstteki kalple Favorilerim ekranına gidin.
+- Do It Yourself ekranında isim girip Oluştur düğmesini kullanın veya dört adımı sırayla geçin. Klasik modelde yazı ürünün üzerinde, kalp modelinde taslak olarak altta görünür. Yazı, sembol, kaplama ve ölçü sepet satırında saklanır.
+- Önceki demo kayıtlarını karıştırmamak için ilk denemede gizli pencere kullanabilirsiniz. Projede gerçek ödeme yoktur.
 
 ### İsteğe bağlı Firebase emülatörü
 
