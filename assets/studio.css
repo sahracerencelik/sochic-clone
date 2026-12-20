@@ -1,0 +1,349 @@
+.atelier {
+  text-align: center;
+  color: #181818;
+  font:
+    16px Arial,
+    sans-serif;
+  padding-bottom: 55px;
+}
+.diybar,
+main {
+  width: min(94%, 1170px);
+  margin: auto;
+}
+.diybar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 14px;
+  min-height: 80px;
+}
+.diybar .row {
+  margin-left: auto;
+  gap: 6px;
+  font-size: 16px;
+}
+.diylogo {
+  display: inline-block;
+  font:
+    25px/1.25 'Trebuchet MS',
+    sans-serif;
+  letter-spacing: 1.5px;
+  border: 2px solid #202020;
+  padding: 3px 9px;
+  color: black;
+}
+.diybar .diylogo {
+  margin-right: 5%;
+}
+header {
+  border-bottom: 1px solid #ddd;
+  box-shadow: none;
+}
+.studiohero,
+.design {
+  display: grid;
+  grid-template-columns: 53% 47%;
+  align-items: center;
+  margin: 20px 0 25px;
+}
+.art {
+  position: relative;
+  container-type: inline-size;
+}
+.art img {
+  aspect-ratio: 16/9;
+}
+.art > div {
+  position: absolute;
+  inset: 5% 0 auto;
+  font: 4cqw Georgia;
+}
+.art p {
+  font: 4cqw Georgia;
+  margin: 2%;
+}
+.art .diylogo {
+  font-size: 3.4cqw;
+}
+.art b {
+  position: absolute;
+  left: 6%;
+  top: 49%;
+  font-size: 2.4cqw;
+}
+.art b:last-child {
+  left: auto;
+  right: 5%;
+  top: 59%;
+}
+.art em {
+  display: block;
+  font: 700 7cqw Georgia;
+  color: #102654;
+}
+form,
+.design > div + div {
+  padding: 0 0 0 9%;
+}
+h1,
+h2 {
+  font: 700 24px Arial;
+  margin: 0;
+}
+h2 {
+  font-weight: 400;
+  margin: 36px auto 24px;
+}
+p {
+  margin: 4px 0 20px;
+  line-height: 1.4;
+}
+input,
+.action {
+  width: 100%;
+  height: 51px;
+  font-size: 17px;
+  text-align: center;
+  border: 1px solid #777;
+  border-radius: 0;
+}
+.action {
+  background: #f48776;
+  border-color: #f48776;
+  color: white;
+  margin-top: 10px;
+}
+.action:disabled {
+  background: #ccc;
+  border-color: #aaa;
+  opacity: 1;
+}
+.wizard {
+  border: 1px solid #d8d8d8;
+  padding-bottom: 50px;
+  scroll-margin-top: 30px;
+}
+.progress {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  background: #ddd;
+  overflow: hidden;
+}
+.progress button {
+  height: 60px;
+  width: 25%;
+  background: white;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 29px) 0,
+    100% 50%,
+    calc(100% - 29px) 100%,
+    0 100%,
+    29px 50%
+  );
+  margin-left: -28px;
+  flex-grow: 1;
+  opacity: 1;
+  color: #777;
+  padding: 0 28px;
+}
+.progress button:first-child {
+  margin-left: 0;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 29px) 0,
+    100% 50%,
+    calc(100% - 29px) 100%,
+    0 100%
+  );
+}
+.progress button:last-child {
+  margin-right: -30px;
+  padding-right: 56px;
+}
+.progress button[aria-current] {
+  background: #f48776;
+  color: white;
+}
+.choices,
+.options > div {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+.choices button {
+  width: 22%;
+  max-width: 250px;
+  aspect-ratio: 1;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 18px #0001;
+}
+.choices img {
+  width: 73%;
+}
+.choices button:hover,
+.options button[aria-pressed='true'] {
+  border-color: #ef7866;
+  color: #bc4938;
+}
+.hint {
+  margin: 48px 0 15px;
+  color: #777;
+  font-size: 14px;
+}
+.options > div {
+  gap: 5px;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+.options button {
+  padding: 9px;
+  min-width: 35px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+.design {
+  width: min(94%, 850px);
+  margin: 25px auto 0;
+  grid-template-columns: 1fr 1fr;
+}
+.preview img {
+  aspect-ratio: 1;
+  max-width: 315px;
+  margin: auto;
+}
+.preview[data-metal='Gümüş'] img {
+  filter: grayscale(1);
+}
+.preview[data-metal='Rose Kaplama'] img {
+  filter: sepia(0.55) hue-rotate(-33deg) saturate(1.8);
+}
+.preview[data-metal='Altın Kaplama'] img {
+  filter: sepia(0.65) saturate(1.7);
+}
+output {
+  display: block;
+  font: italic bold clamp(30px, 3vw, 44px) Georgia;
+  color: #bd8e41;
+  text-shadow:
+    0 1px #684217,
+    0 4px 6px #0002;
+  overflow-wrap: anywhere;
+}
+.preview[data-metal='Gümüş'] output {
+  color: #aaa;
+  text-shadow: 0 1px #434343;
+}
+.preview[data-metal='Rose Kaplama'] output {
+  color: #d88d74;
+}
+.back {
+  margin-top: 15px;
+}
+dialog {
+  width: min(92%, 450px);
+  border: 0;
+  padding: 24px;
+}
+dialog::backdrop {
+  background: #0006;
+}
+@media (max-width: 900px) {
+  .diybar {
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 11px;
+    padding: 14px 0;
+    justify-content: center;
+  }
+  .diybar .diylogo {
+    margin-right: auto;
+    font-size: 18px;
+  }
+  .diybar .row {
+    font-size: 13px;
+  }
+  .diybar > button:not(:last-child),
+  .diybar > a:not(.row, .diylogo) {
+    order: 1;
+  }
+  .studiohero,
+  .design {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  form,
+  .design > div + div {
+    padding: 0;
+  }
+  h1,
+  h2 {
+    font-size: 19px;
+  }
+  .choices {
+    gap: 6px;
+  }
+  .choices button {
+    width: 30%;
+    font-size: 13px;
+  }
+  .choices svg {
+    width: 45%;
+    height: auto;
+  }
+  .progress button,
+  .progress button:last-child {
+    clip-path: none;
+    margin: 0;
+    padding: 2px;
+    border-right: 1px solid #eee;
+    font-size: 12px;
+  }
+  .wizard {
+    padding-bottom: 22px;
+  }
+  .preview img {
+    max-width: 190px;
+  }
+  .design h2 {
+    margin: 0 0 20px;
+  }
+  .options button {
+    font-size: 13px;
+  }
+  .art .diylogo {
+    padding: 2px 6px;
+    border-width: 1px;
+  }
+}
+.engrave {
+  position: relative;
+  container-type: inline-size;
+  max-width: 315px;
+  margin: auto;
+}
+.engrave span {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  color: #52290f;
+  font: bold italic 5cqw Georgia;
+  text-shadow: 0 1px 1px white;
+}
+.engrave[data-group='1'] span {
+  top: 65.5%;
+}
+.engrave[data-group='2'] span {
+  top: 68%;
+  font-size: 3.6cqw !important;
+}
+@media (max-width: 900px) {
+  .engrave {
+    max-width: 190px;
+  }
+}
