@@ -7,6 +7,7 @@ const read = (name) =>
   );
 const app = express(),
   products = read('products'),
+  navigation=read('navigation'),
   campaigns = read('campaigns');
 app.use(cors({ origin: /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/ }));
 const norm = (s) =>
@@ -16,6 +17,10 @@ const norm = (s) =>
     .normalize('NFD')
     .replace(/\p{M}/gu, '');
 const price = (p) => (p.price * (100 - p.discount)) / 100;
+function inSection(p,query){
+ return !query.tur || navigation[p.category]?.some(g=>g.label===query.tur&&g.images.includes(p.img))
+}
+app.get('/studio',(_,res)=>res.json([87,88,89,90,91,92].map(img=>products.find(p=>p.img===img))));
 function list(req, res) {
   const {
     q = '',
@@ -42,7 +47,7 @@ function list(req, res) {
       norm(p.name + ' ' + p.material + ' ' + p.collection).includes(
         norm(q).trim(),
       ) &&
-      (!category || category === p.category) &&
+      (!category || category === p.category) && inSection(p,req.query) &&
       tags.every((k) => !req.query[k] || req.query[k] === p[k]) &&
       (!req.query.size || p.sizes.includes(req.query.size)) &&
       (!req.query.sale || p.discount > 0) &&
@@ -69,7 +74,7 @@ function list(req, res) {
 const missing = (_, res) => res.status(404).json({ error: 'Kayıt bulunamadı' });
 app.get('/facets', (req, res) => {
   const rows = products.filter((p) =>
-    ['category', 'brand', 'collection'].every(
+    inSection(p,req.query)&&['category', 'brand', 'collection'].every(
       (k) => !req.query[k] || req.query[k] === p[k],
     ),
   );

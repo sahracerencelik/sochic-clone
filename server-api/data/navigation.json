@@ -1,0 +1,814 @@
+{
+  "kolye": [
+    {
+      "label": "Altın Kolye",
+      "images": [
+        103,
+        137,
+        138,
+        139,
+        140
+      ]
+    },
+    {
+      "label": "Anne Bebek Kolye",
+      "images": [
+        93
+      ]
+    },
+    {
+      "label": "Baget Kolye",
+      "images": [
+        94
+      ]
+    },
+    {
+      "label": "Burç Kolye",
+      "images": [
+        95
+      ]
+    },
+    {
+      "label": "Choker Kolye",
+      "images": [
+        96
+      ]
+    },
+    {
+      "label": "Çoklu Kolye",
+      "images": [
+        97,
+        138
+      ]
+    },
+    {
+      "label": "Deniz Kabuğu Kolye",
+      "images": [
+        98
+      ]
+    },
+    {
+      "label": "Doğal Taşlı Kolye",
+      "images": [
+        99
+      ]
+    },
+    {
+      "label": "Gerdanlık Kolye",
+      "images": [
+        100
+      ]
+    },
+    {
+      "label": "Harfli Kolye",
+      "images": [
+        101
+      ]
+    },
+    {
+      "label": "Hediyelik Kolye",
+      "images": [
+        1,
+        2,
+        63,
+        64
+      ]
+    },
+    {
+      "label": "İnci Kolye",
+      "images": [
+        4,
+        139
+      ]
+    },
+    {
+      "label": "İncili Altın Kolye",
+      "images": [
+        139
+      ]
+    },
+    {
+      "label": "İtalyan Kolye",
+      "images": [
+        137
+      ]
+    },
+    {
+      "label": "Kişiye Özel Kolye",
+      "images": [
+        88,
+        91
+      ]
+    },
+    {
+      "label": "Madalyon Kolye",
+      "images": [
+        95,
+        108
+      ]
+    },
+    {
+      "label": "Minimal Kolye",
+      "images": [
+        1,
+        2,
+        3,
+        62
+      ]
+    },
+    {
+      "label": "Plaka Kolye",
+      "images": [
+        88
+      ]
+    },
+    {
+      "label": "Renkli Taşlı Kolye",
+      "images": [
+        99,
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "label": "Safir Renkli Kolye",
+      "images": [
+        103
+      ]
+    },
+    {
+      "label": "Su Yolu Kolye",
+      "images": [
+        107
+      ]
+    },
+    {
+      "label": "Tasarım Kolye",
+      "images": [
+        64,
+        65,
+        93
+      ]
+    },
+    {
+      "label": "Tektaş Kolye",
+      "images": [
+        3
+      ]
+    },
+    {
+      "label": "Uzun Kolye",
+      "images": [
+        106
+      ]
+    },
+    {
+      "label": "Üçlü Kolye",
+      "images": [
+        97
+      ]
+    },
+    {
+      "label": "Y Kolye",
+      "images": [
+        105
+      ]
+    },
+    {
+      "label": "Yakut Renkli Kolye",
+      "images": [
+        102
+      ]
+    },
+    {
+      "label": "Zincir Kolye",
+      "images": [
+        137,
+        138,
+        106
+      ]
+    },
+    {
+      "label": "Zümrüt Rengi Kolye",
+      "images": [
+        104
+      ]
+    }
+  ],
+  "bileklik": [
+    {
+      "label": "Altın Bileklik",
+      "images": [
+        109,
+        118
+      ]
+    },
+    {
+      "label": "Asansörlü Bileklik",
+      "images": [
+        109
+      ]
+    },
+    {
+      "label": "Baget Bileklik",
+      "images": [
+        110
+      ]
+    },
+    {
+      "label": "Burç Bileklik",
+      "images": [
+        111
+      ]
+    },
+    {
+      "label": "Doğal Taşlı Bileklik",
+      "images": [
+        112
+      ]
+    },
+    {
+      "label": "Harfli Bileklik",
+      "images": [
+        113
+      ]
+    },
+    {
+      "label": "İnci Bileklik",
+      "images": [
+        68
+      ]
+    },
+    {
+      "label": "İpli Bileklik",
+      "images": [
+        114
+      ]
+    },
+    {
+      "label": "İtalyan Bileklik",
+      "images": [
+        118
+      ]
+    },
+    {
+      "label": "Kelepçe Bileklik",
+      "images": [
+        67,
+        13
+      ]
+    },
+    {
+      "label": "Minimal Bileklik",
+      "images": [
+        68,
+        69,
+        92
+      ]
+    },
+    {
+      "label": "Renkli Taşlı Bileklik",
+      "images": [
+        112,
+        116
+      ]
+    },
+    {
+      "label": "Su Yolu Bileklik",
+      "images": [
+        15,
+        66
+      ]
+    },
+    {
+      "label": "Şahmeran Bileklik",
+      "images": [
+        117
+      ]
+    },
+    {
+      "label": "Tasarım Bileklik",
+      "images": [
+        92,
+        89,
+        115
+      ]
+    },
+    {
+      "label": "Yıldız Bileklik",
+      "images": [
+        115
+      ]
+    },
+    {
+      "label": "Zincir Bileklik",
+      "images": [
+        14,
+        16,
+        69,
+        118
+      ]
+    },
+    {
+      "label": "Zümrüt Renkli Bileklik",
+      "images": [
+        116
+      ]
+    }
+  ],
+  "kupe": [
+    {
+      "label": "Altın Küpe",
+      "images": [
+        134,
+        135,
+        136
+      ]
+    },
+    {
+      "label": "Baget Küpe",
+      "images": [
+        121
+      ]
+    },
+    {
+      "label": "Çoklu Küpe",
+      "images": [
+        135
+      ]
+    },
+    {
+      "label": "Doğal Taşlı Küpe",
+      "images": [
+        122
+      ]
+    },
+    {
+      "label": "Halka Küpe",
+      "images": [
+        5,
+        70
+      ]
+    },
+    {
+      "label": "Harfli Küpe",
+      "images": [
+        123
+      ]
+    },
+    {
+      "label": "İnci Küpe",
+      "images": [
+        6,
+        72
+      ]
+    },
+    {
+      "label": "Kıkırdak Küpe",
+      "images": [
+        135
+      ]
+    },
+    {
+      "label": "Kombin Küpe",
+      "images": [
+        135
+      ]
+    },
+    {
+      "label": "Minimal Küpe",
+      "images": [
+        73,
+        136,
+        7
+      ]
+    },
+    {
+      "label": "Safir Renkli Küpe",
+      "images": [
+        134
+      ]
+    },
+    {
+      "label": "Sallantılı Küpe",
+      "images": [
+        8,
+        71
+      ]
+    },
+    {
+      "label": "Tasarım Küpe",
+      "images": [
+        73,
+        123
+      ]
+    },
+    {
+      "label": "Tek Taş Küpe",
+      "images": [
+        7,
+        134
+      ]
+    },
+    {
+      "label": "Top Küpe",
+      "images": [
+        136
+      ]
+    },
+    {
+      "label": "Yakut Renkli Küpe",
+      "images": [
+        124
+      ]
+    },
+    {
+      "label": "Zümrüt Renkli Küpe",
+      "images": [
+        133
+      ]
+    }
+  ],
+  "yuzuk": [
+    {
+      "label": "Altın Yüzük",
+      "images": [
+        126
+      ]
+    },
+    {
+      "label": "Baget Yüzük",
+      "images": [
+        12
+      ]
+    },
+    {
+      "label": "Beştaş Yüzük",
+      "images": [
+        125
+      ]
+    },
+    {
+      "label": "Doğal Taş Yüzük",
+      "images": [
+        130
+      ]
+    },
+    {
+      "label": "Hediyelik Yüzük",
+      "images": [
+        77,
+        74,
+        90
+      ]
+    },
+    {
+      "label": "İncili Yüzük",
+      "images": [
+        126
+      ]
+    },
+    {
+      "label": "Minimal Yüzük",
+      "images": [
+        9,
+        74,
+        131
+      ]
+    },
+    {
+      "label": "Mozanit Yüzük",
+      "images": [
+        9
+      ]
+    },
+    {
+      "label": "Safir Renkli Yüzük",
+      "images": [
+        127
+      ]
+    },
+    {
+      "label": "Tamtur Yüzük",
+      "images": [
+        75
+      ]
+    },
+    {
+      "label": "Tasarım Yüzük",
+      "images": [
+        77,
+        90,
+        132
+      ]
+    },
+    {
+      "label": "Tektaş Yüzük",
+      "images": [
+        9,
+        11
+      ]
+    },
+    {
+      "label": "Tria Yüzük",
+      "images": [
+        129
+      ]
+    },
+    {
+      "label": "Yakut Renkli Yüzük",
+      "images": [
+        128
+      ]
+    },
+    {
+      "label": "Zümrüt Rengi Yüzük",
+      "images": [
+        76
+      ]
+    }
+  ],
+  "erkek": [
+    {
+      "label": "Erkek Bileklik",
+      "images": [
+        40,
+        41,
+        42,
+        43,
+        118,
+        119
+      ]
+    },
+    {
+      "label": "Erkek Altın Bileklik",
+      "images": [
+        118
+      ]
+    },
+    {
+      "label": "Erkek Çelik Bileklik",
+      "images": [
+        119
+      ]
+    },
+    {
+      "label": "Erkek Deri Bileklik",
+      "images": [
+        40,
+        43
+      ]
+    },
+    {
+      "label": "Erkek Gümüş Bileklik",
+      "images": [
+        41
+      ]
+    },
+    {
+      "label": "Erkek Kolye",
+      "images": [
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "label": "Erkek Çelik Kolye",
+      "images": [
+        44,
+        47
+      ]
+    },
+    {
+      "label": "Erkek Gümüş Kolye",
+      "images": [
+        45,
+        46
+      ]
+    },
+    {
+      "label": "Erkek Küpe",
+      "images": [
+        54,
+        55
+      ]
+    },
+    {
+      "label": "Erkek Çelik Küpe",
+      "images": [
+        54
+      ]
+    },
+    {
+      "label": "Erkek Gümüş Küpe",
+      "images": [
+        55
+      ]
+    },
+    {
+      "label": "Erkek Yüzük",
+      "images": [
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "label": "Tesbih",
+      "images": [
+        78,
+        79
+      ]
+    },
+    {
+      "label": "Kol Düğmesi",
+      "images": [
+        52,
+        53
+      ]
+    }
+  ],
+  "taki-seti": [
+    {
+      "label": "Altın Takı Seti",
+      "images": [
+        83
+      ]
+    },
+    {
+      "label": "Düğün Takı Seti",
+      "images": [
+        81,
+        82
+      ]
+    },
+    {
+      "label": "Gümüş Takı Seti",
+      "images": [
+        81,
+        82
+      ]
+    },
+    {
+      "label": "İnci Takı Seti",
+      "images": [
+        82
+      ]
+    },
+    {
+      "label": "Nişan Takı Seti",
+      "images": [
+        81,
+        83
+      ]
+    },
+    {
+      "label": "Pırlanta Takı Seti",
+      "images": [
+        81
+      ]
+    },
+    {
+      "label": "Su Yolu Takı Seti",
+      "images": [
+        81
+      ]
+    }
+  ],
+  "aksesuar": [
+    {
+      "label": "Anahtarlık",
+      "images": [
+        80
+      ]
+    },
+    {
+      "label": "Broş",
+      "images": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "label": "Charm",
+      "images": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "label": "Çocuk",
+      "images": [
+        86
+      ]
+    },
+    {
+      "label": "Mücevher Kutusu",
+      "images": [
+        84
+      ]
+    },
+    {
+      "label": "Piercing",
+      "images": [
+        85
+      ]
+    },
+    {
+      "label": "Vücut Zinciri",
+      "images": [
+        120
+      ]
+    },
+    {
+      "label": "Saat",
+      "images": [
+        20,
+        21,
+        22
+      ]
+    }
+  ],
+  "altin": [
+    {
+      "label": "Yüzük",
+      "images": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "label": "Kolye",
+      "images": [
+        3,
+        63,
+        94,
+        140
+      ]
+    },
+    {
+      "label": "Bileklik",
+      "images": [
+        15,
+        66,
+        110,
+        109
+      ]
+    },
+    {
+      "label": "Küpe",
+      "images": [
+        7,
+        70,
+        121,
+        8
+      ]
+    }
+  ],
+  "pirlanta": [
+    {
+      "label": "Yüzük",
+      "images": [
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "label": "Kolye",
+      "images": [
+        3,
+        63,
+        94,
+        140
+      ]
+    },
+    {
+      "label": "Bileklik",
+      "images": [
+        15,
+        66,
+        110,
+        109
+      ]
+    },
+    {
+      "label": "Küpe",
+      "images": [
+        7,
+        70,
+        121,
+        8
+      ]
+    }
+  ]
+}
