@@ -1,5 +1,11 @@
 [
   {
+    "title": "Yeni Yıl Hediyeni",
+    "sub": "Atelier’de Keşfet",
+    "url": "/kampanya/online-ozel",
+    "img": "gifts"
+  },
+  {
     "title": "Işığın İzinde",
     "sub": "Yeni sezon koleksiyonu",
     "url": "/koleksiyon/editorun-secimi",
@@ -7,14 +13,8 @@
   },
   {
     "title": "Altın Dokunuş",
-    "sub": "Zamansız parçalar",
-    "url": "/kategori/altin",
-    "img": "7"
-  },
-  {
-    "title": "İnci Işıltısı",
-    "sub": "Günün seçkisi",
-    "url": "/kategori/kupe",
-    "img": "6"
+    "sub": "Sezonun bileklikleri",
+    "url": "/kategori/bileklik",
+    "img": "27"
   }
 ]

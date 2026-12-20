@@ -1,11 +1,11 @@
-process.env.NITRO_NO_UNIX_SOCKET = "1"
-import { infos } from './utils/content'
+process.env.NITRO_NO_UNIX_SOCKET = '1';
+import { infos } from './utils/content';
 export default defineNuxtConfig({
   compatibilityDate: '2025-05-01',
   modules: ['@pinia/nuxt'],
   devtools: { enabled: false },
   components: [{ path: '~/components', pathPrefix: false }],
-  css: ['~/assets/main.css'],
+  css: ['~/assets/main.css', '~/assets/storefront.css'],
   typescript: { strict: true },
   app: {
     head: {
@@ -16,6 +16,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       apiBase: 'http://127.0.0.1:3001',
+      firebaseEmulator: false,
       firebaseKey: '',
       firebaseProject: '',
       firebaseApp: '',
@@ -45,9 +46,10 @@ export default defineNuxtConfig({
     '/sifremi-unuttum': { ssr: false },
   },
   nitro: {
+    ...{ compressPublicAssets: { gzip: true, brotli: true } },
     prerender: {
       crawlLinks: false,
       routes: Object.keys(infos).map((key) => '/sayfa/' + key),
     },
   },
-})
+});

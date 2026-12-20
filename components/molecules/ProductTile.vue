@@ -14,7 +14,7 @@ defineEmits(['like', 'preview'])
             rose: p.material === 'Rose Kaplama',
           }"
           :id="p.img"
-          :alt="p.name"
+          alt=""
         /><AtBadge v-if="p.discount">%{{ p.discount }}</AtBadge>
       </div>
       <h3>{{ p.name }}</h3>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const route = useRoute(),
   menu = useCatalogStore().menu,
-  ui = useUiStore()
+  ui = useUiStore();
 const f = reactive({
   category: String(
     route.params.slug && route.path.startsWith('/kategori/')
@@ -10,11 +10,18 @@ const f = reactive({
   ),
   brand: String(route.query.brand || ''),
   material: String(route.query.material || ''),
+  occasion: String(route.query.occasion || ''),
+  recipient: String(route.query.recipient || ''),
+  tone: String(route.query.tone || ''),
+  model: String(route.query.model || ''),
+  collection: String(route.query.collection || ''),
+  size: String(route.query.size || ''),
+  sale: String(route.query.sale || ''),
   min: String(route.query.min || ''),
   max: String(route.query.max || ''),
-})
+});
 function apply(reset = false) {
-  ui.panel = ''
+  ui.panel = '';
   navigateTo({
     path: route.path,
     query: {
@@ -24,7 +31,7 @@ function apply(reset = false) {
         ? {}
         : Object.fromEntries(Object.entries(f).filter((x) => x[1] !== ''))),
     },
-  })
+  });
 }
 </script>
 <template>

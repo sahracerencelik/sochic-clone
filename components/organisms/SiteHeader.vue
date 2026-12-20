@@ -2,12 +2,12 @@
 const { menu } = storeToRefs(useCatalogStore()),
   ui = useUiStore(),
   cart = useCartStore(),
-  auth = useAuthStore()
+  auth = useAuthStore();
 const open = ref(''),
   nav = computed(() => [
     ...menu.value.categories.slice(8, 9),
     ...menu.value.categories.slice(0, 8),
-  ])
+  ]);
 </script>
 <template>
   <header @mouseleave="open = ''">
@@ -30,7 +30,8 @@ const open = ref(''),
           <AtIcon name="Menu" /></button
         ><NuxtLink class="desktop row" to="/magazalar"
           ><AtIcon name="MapPin" />Mağazalar</NuxtLink
-        ><NuxtLink class="desktop" to="/sayfa/bayilik">Bayimiz Ol</NuxtLink
+        ><NuxtLink class="desktop row" to="/sayfa/bayilik"
+          ><AtIcon name="Store" /> Bayimiz Ol</NuxtLink
         ><button class="mobile" aria-label="Arama" @click="ui.panel = 'search'">
           <AtIcon name="Search" />
         </button>
@@ -61,13 +62,14 @@ const open = ref(''),
         :key="c.slug"
         :to="'/kategori/' + c.slug"
         @mouseenter="open = c.slug"
-        >{{ c.name }}</NuxtLink
+        >{{ c.name }}<AtIcon name="ChevronDown" /></NuxtLink
       ><NuxtLink
         class="accent"
         @mouseenter="open = ''"
         to="/kampanya/online-ozel"
         >Online Özel</NuxtLink
-      ><NuxtLink @mouseenter="open = ''" to="/tasarla">Kendin Tasarla</NuxtLink
+      ><NuxtLink @mouseenter="open = ''" class="script-link" to="/tasarla"
+        >Kendin Tasarla</NuxtLink
       ><NuxtLink @mouseenter="open = ''" to="/blog">Blog</NuxtLink>
       <div v-if="open" class="mega">
         <div class="stack">
