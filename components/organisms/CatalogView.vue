@@ -33,7 +33,13 @@ const { data: options } = await useApi<Record<string, string[]>>(
   () =>
     '/facets' +
     (scope.value
-      ? '?' + scope.value + '=' + encodeURIComponent(String(route.params.slug))
+      ? '?' +
+        scope.value +
+        '=' +
+        encodeURIComponent(String(route.params.slug)) +
+        (route.query.tur
+          ? '&tur=' + encodeURIComponent(String(route.query.tur))
+          : '')
       : ''),
 );
 function update(key: string, value: string | number) {
@@ -54,8 +60,22 @@ const active = computed(() =>
   <div class="wrap catalog">
     <Breadcrumbs :title="title" />
     <div class="result-head">
-      <AtTitle>{{ title }}</AtTitle
-      ><span>({{ result?.total || 0 }} sonuç)</span>
+      <AtTitle>{{ title }}</AtTitle><span
+        >({{ result?.total || 0 }} sonuç)</span
+      >
+    </div>
+    <div class="menbar" v-if="route.params.slug === 'erkek'">
+      <NuxtLink to="/kategori/erkek" :class="{ selected: !route.query.tur }"
+        >Tümü</NuxtLink
+      >
+      <template v-for="(x, i) in categoryLinks.erkek" :key="x.label"
+        ><NuxtLink
+          v-if="menSections.includes(i)"
+          :to="sectionUrl('erkek', x.label)"
+          :class="{ selected: x.label === route.query.tur }"
+          >{{ x.label }}</NuxtLink
+        ></template
+      >
     </div>
     <div class="toolbar">
       <button aria-label="Filtrele" class="row" @click="ui.panel = 'filter'">

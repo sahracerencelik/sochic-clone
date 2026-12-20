@@ -797,3 +797,241 @@ nav .accent {
     top: 40px;
   }
 }
+nav.desktop {
+  gap: 8px;
+  max-width: 1490px;
+  padding: 0 4%;
+}
+nav > a[aria-expanded='true'] {
+  box-shadow: inset 0 -2px black;
+}
+nav .mega {
+  justify-content: flex-start;
+  padding: 20px max(5%, calc(50% - 680px)) 26px;
+  gap: clamp(15px, 2vw, 42px);
+  text-transform: none;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.modelcol,
+.submobile {
+  display: grid;
+  gap: 17px;
+  font-size: clamp(12px, 0.94vw, 16px);
+  font-weight: 600;
+}
+.modelcol {
+  min-width: max-content;
+}
+.modelcol .heavy {
+  text-transform: uppercase;
+  font-weight: 800;
+}
+.promos {
+  display: flex;
+  margin-left: auto;
+  gap: 18px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 13px;
+}
+.promos img {
+  width: clamp(116px, 12vw, 202px);
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.submobile {
+  padding: 16px 20px 6px;
+  font-weight: 400;
+  font-size: 14px;
+}
+.wishlink,
+.userbox {
+  position: relative;
+  display: flex;
+}
+.wishlink sup,
+.tools sup {
+  background: #891923;
+}
+.userlinks {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: -30px;
+  background: white;
+  z-index: 6;
+  box-shadow: 0 10px 22px #0001;
+  border-radius: 6px;
+  padding: 12px;
+  min-width: 190px;
+}
+.userlinks a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px;
+}
+.userlinks a:hover,
+.customer a:hover {
+  background: #eee;
+}
+@media (min-width: 1051px) {
+  .userbox:hover .userlinks,
+  .userbox:focus-within .userlinks {
+    display: grid;
+  }
+}
+.menbar {
+  display: flex;
+  gap: 24px;
+  overflow: auto;
+  margin: 0 0 22px;
+  white-space: nowrap;
+}
+.menbar > * {
+  padding: 10px 0;
+  border-bottom: 2px solid transparent;
+  font-size: 15px;
+}
+.menbar .selected {
+  border-color: currentColor;
+  font-weight: bold;
+}
+.account {
+  min-height: 600px;
+  gap: 4%;
+  margin-top: 38px;
+}
+.account > section {
+  min-width: 0;
+}
+.account aside.customer {
+  padding: 16px;
+  gap: 15px;
+  box-shadow: 0 0 22px #00000007;
+  border: 0;
+}
+.customer h2,
+.popular h2 {
+  font:
+    700 24px Arial,
+    sans-serif;
+  margin: 0 0 8px;
+}
+.customer a,
+.customer button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #f6f6f6;
+  border-radius: 14px;
+  font-weight: 600;
+  padding: 21px 16px;
+}
+.customer a svg:last-child {
+  margin-left: auto;
+  width: 15px;
+}
+.customer .router-link-exact-active {
+  background: #eee;
+}
+.stack.customer > button {
+  justify-content: center;
+  background: white;
+  border: 1px solid #eee;
+  width: 100%;
+}
+.wishlist h1 {
+  font: bold 32px Georgia;
+  margin: 0 0 24px;
+}
+.nohearts {
+  text-align: center;
+  padding: 100px 0;
+  color: #646464;
+}
+.nohearts svg {
+  width: 44px;
+  height: 44px;
+  stroke-width: 1;
+}
+.popular {
+  margin: 80px auto 48px;
+  width: min(88%, 860px);
+}
+.popular h2 {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.popular > div {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.popular > div > div {
+  display: grid;
+  gap: 9px;
+  font-size: 13px;
+  border-left: 1px solid #ddd;
+  padding-left: 24px;
+}
+.popular > div > div:first-child {
+  border: 0;
+}
+.feature {
+  background: #fdf0eb;
+}
+.feature img {
+  width: 54%;
+  height: auto;
+  mix-blend-mode: normal;
+}
+.feature > div {
+  flex: 1;
+}
+@media (max-width: 900px) {
+  .account aside.customer {
+    padding: 2px;
+    gap: 6px;
+  }
+  .customer a,
+  .customer button {
+    padding: 12px;
+    gap: 5px;
+  }
+  .customer a svg:last-child {
+    display: none;
+  }
+  .stack.customer > button {
+    width: auto;
+  }
+  .popular > div {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .popular > div > div {
+    padding-left: 8px;
+  }
+  .feature {
+    flex-direction: column;
+    padding-bottom: 22px;
+  }
+  .feature img {
+    width: 100%;
+  }
+  .account {
+    min-height: 340px;
+  }
+}
+.menbar a.router-link-exact-active:not(.selected),
+.mega a.router-link-exact-active:not(:hover) {
+  color: inherit;
+}
+@media (max-width: 720px) {
+  .popular {
+    margin: 48px auto 32px;
+  }
+  .wishlist h1 {
+    font-size: 26px;
+  }
+}

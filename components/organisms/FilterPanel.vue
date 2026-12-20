@@ -26,6 +26,7 @@ function apply(reset = false) {
     path: route.path,
     query: {
       q: route.query.q,
+      tur: reset ? undefined : route.query.tur,
       sort: route.query.sort,
       ...(reset
         ? {}
@@ -57,6 +58,10 @@ function apply(reset = false) {
             'Gümüş',
             'Rose Kaplama',
             '14 Ayar Altın',
+            'Deri',
+            'Çelik',
+            'Doğal Taş',
+            'Kadife',
           ]"
           :key="x"
         >

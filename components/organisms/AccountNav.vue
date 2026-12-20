@@ -1,18 +1,19 @@
 <script setup lang="ts">
-const session = useAuth()
+import { profileLinks } from '~/utils/navigation';
+const session = useAuth(),
+  auth = useAuthStore();
 async function logout() {
-  await session.logout()
-  navigateTo('/')
+  await session.logout();
+  navigateTo('/');
 }
 </script>
 <template>
-  <aside class="stack">
-    <h2>Hesabım</h2>
-    <NuxtLink to="/hesap">Profilim</NuxtLink
-    ><NuxtLink to="/hesap/siparisler">Siparişlerim</NuxtLink
-    ><NuxtLink to="/hesap/adresler">Adreslerim</NuxtLink
-    ><NuxtLink to="/favoriler">Favorilerim</NuxtLink
-    ><NuxtLink to="/hesap/yorumlar">Yorumlarım</NuxtLink
-    ><button class="link" @click="logout">Çıkış Yap</button>
+  <aside class="stack customer">
+    <h2>Merhaba, {{ auth.profile.name }}</h2>
+    <NuxtLink v-for="[icon, title, path] in profileLinks" :key="path" :to="path"
+      ><AtIcon :name="icon" />{{ title }}<AtIcon name="ChevronRight"
+    /></NuxtLink>
+    <button v-if="auth.user" @click="logout">Çıkış Yap</button
+    ><NuxtLink v-else to="/giris">Giriş Yap</NuxtLink>
   </aside>
 </template>

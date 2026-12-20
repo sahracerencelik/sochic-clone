@@ -4,7 +4,12 @@ const props = defineProps<{ p: Product; metal: string }>();
 const fav = useFavoritesStore(),
   index = ref(0),
   zoom = ref(false);
-const shots = computed(() => [props.p.img, props.p.img]);
+const shots = computed(() => [
+  props.p.img,
+  ({ 40: 57, 45: 56, 48: 58, 3: 59, 15: 60, 9: 61 } as Record<number, number>)[
+    props.p.img
+  ] || props.p.img,
+]);
 function select(i: number) {
   index.value = i;
   zoom.value = false;
@@ -24,7 +29,7 @@ function select(i: number) {
           :id="id"
           :alt="p.name"
           :class="{
-            zoom: i,
+            zoom: i && id === p.img,
             silver: metal === 'Gümüş',
             rose: metal === 'Rose Kaplama',
           }"
@@ -34,15 +39,23 @@ function select(i: number) {
     <div class="focus-photo">
       <button class="gallery" aria-label="Yakınlaştır" @click="zoom = !zoom">
         <AtPicture
-          :id="p.img"
+          :id="shots[index] || p.img"
           :alt="p.name"
           :style="{
-            transform: 'scale(' + (zoom ? 2.1 : index ? 1.42 : 1) + ')',
+            transform:
+              'scale(' +
+              (zoom ? 2.1 : index && shots[index] === p.img ? 1.42 : 1) +
+              ')',
           }"
           :class="{ silver: metal === 'Gümüş', rose: metal === 'Rose Kaplama' }"
         />
       </button>
-      <button aria-label="Favori" class="p-heart" @click="fav.toggle(p)">
+      <button
+        aria-label="Favori"
+        :aria-pressed="fav.has(p.id)"
+        class="p-heart"
+        @click="fav.toggle(p)"
+      >
         <ClientOnly
           ><AtIcon name="Heart" :fill="fav.has(p.id) ? 'currentColor' : 'none'"
         /></ClientOnly>

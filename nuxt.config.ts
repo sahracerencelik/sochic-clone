@@ -40,6 +40,7 @@ export default defineNuxtConfig({
     '/odeme/**': { ssr: false },
     '/hesap': { ssr: false },
     '/hesap/**': { ssr: false },
+    '/account/wishlist': { ssr: false },
     '/favoriler': { ssr: false },
     '/giris': { ssr: false },
     '/kayit': { ssr: false },

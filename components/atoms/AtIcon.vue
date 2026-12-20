@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import {
+  LockKeyhole,
   ShoppingBag,
-  ChevronDown, CreditCard, Store, ZoomIn,
+  ChevronDown,
+  CreditCard,
+  Store,
+  ZoomIn,
   Heart,
   Search,
   UserRound,
@@ -21,10 +25,14 @@ import {
   ArrowRight,
   ArrowLeft,
   Star,
-} from 'lucide-vue-next'
+} from 'lucide-vue-next';
 const icons = {
+  LockKeyhole,
   ShoppingBag,
-  ChevronDown, CreditCard, Store, ZoomIn,
+  ChevronDown,
+  CreditCard,
+  Store,
+  ZoomIn,
   Heart,
   Search,
   UserRound,
@@ -44,8 +52,8 @@ const icons = {
   ArrowRight,
   ArrowLeft,
   Star,
-}
-defineProps<{ name: keyof typeof icons }>()
+};
+defineProps<{ name: keyof typeof icons }>();
 </script>
 <template>
   <component

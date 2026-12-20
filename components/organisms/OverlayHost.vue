@@ -1,7 +1,8 @@
 <script setup lang="ts">
+const expanded = ref('');
 const ui = useUiStore(),
   menu = useCatalogStore().menu,
-  allow = ref(localStorage.getItem('optional') === 'true')
+  allow = ref(localStorage.getItem('optional') === 'true');
 const titles: Record<string, string> = {
   menu: 'Menü',
   search: 'Arama',
@@ -10,23 +11,23 @@ const titles: Record<string, string> = {
   address: 'Adres Bilgileri',
   cookies: 'Çerez Ayarları',
   filter: 'Filtrele',
-}
+};
 function savePrefs() {
-  localStorage.setItem('optional', String(allow.value))
-  close()
+  localStorage.setItem('optional', String(allow.value));
+  close();
 }
 function close() {
-  ui.panel = ''
+  ui.panel = '';
 }
 function esc(e: KeyboardEvent) {
-  if (e.key === 'Escape') close()
+  if (e.key === 'Escape') close();
 }
-onMounted(() => window.addEventListener('keydown', esc))
-onUnmounted(() => window.removeEventListener('keydown', esc))
+onMounted(() => window.addEventListener('keydown', esc));
+onUnmounted(() => window.removeEventListener('keydown', esc));
 watch(
   () => ui.panel,
   (v) => (document.body.style.overflow = v ? 'hidden' : ''),
-)
+);
 </script>
 <template>
   <div v-if="ui.panel" class="veil" @click.self="close">
@@ -38,11 +39,29 @@ watch(
     >
       <PanelHead :title="titles[ui.panel] || 'Üyelik'" @close="close" />
       <div @click="close" v-if="ui.panel === 'menu'" class="stack">
-        <NuxtLink
-          v-for="c in menu.categories"
-          :key="c.slug"
-          :to="'/kategori/' + c.slug"
-          >{{ c.name }}</NuxtLink
+        <div v-for="c in menu.categories" :key="c.slug">
+          <div class="between">
+            <NuxtLink :to="'/kategori/' + c.slug">{{ c.name }}</NuxtLink>
+            <button
+              v-if="categoryLinks[c.slug]"
+              :aria-expanded="expanded === c.slug"
+              :aria-label="c.name + ' menüsü'"
+              @click.stop="expanded = expanded === c.slug ? '' : c.slug"
+            >
+              <AtIcon :name="expanded === c.slug ? 'Minus' : 'Plus'" />
+            </button>
+          </div>
+          <div v-if="expanded === c.slug" class="submobile">
+            <NuxtLink
+              v-for="x in categoryLinks[c.slug]"
+              :key="x.label"
+              :to="sectionUrl(c.slug, x.label)"
+              >{{ x.label }}</NuxtLink
+            >
+          </div>
+        </div>
+        <NuxtLink to="/tasarla">Do It Yourself</NuxtLink
+        ><NuxtLink to="/favoriler">Favorilerim</NuxtLink
         ><NuxtLink to="/kampanya/online-ozel">Online Özel</NuxtLink
         ><NuxtLink to="/magazalar">Mağazalar</NuxtLink
         ><NuxtLink to="/blog">Blog</NuxtLink>

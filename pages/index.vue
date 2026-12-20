@@ -19,7 +19,10 @@ useHead({
 });
 const menu = useCatalogStore().menu;
 const { data, error, pending, refresh } = await useApi<Banner[]>('/banners');
-const picks = await useApi<ApiResponse>('/products?limit=4');
+const current = ref('kolye');
+const picks = await useApi<ApiResponse>(
+  () => '/products?limit=4&category=' + current.value,
+);
 const track = ref<HTMLElement>();
 const photos = [26, 27, 28, 29, 4, 9, 16, 1];
 function slide(dir: number) {
@@ -86,7 +89,18 @@ function slide(dir: number) {
       </section>
       <div class="between section">
         <h2>Editörün Seçimi</h2>
-        <AtLink to="/arama">Tümünü Gör</AtLink>
+        <AtLink :to="'/kategori/' + current">Tümünü Gör</AtLink>
+      </div>
+      <div class="menbar">
+        <button
+          v-for="c in menu.categories.slice(0, 5)"
+          :key="c.slug"
+          :class="{ selected: current === c.slug }"
+          :aria-pressed="current === c.slug"
+          @click="current = c.slug"
+        >
+          {{ c.name }}
+        </button>
       </div>
       <StateBox
         :failed="!!picks.error.value"
@@ -95,9 +109,9 @@ function slide(dir: number) {
         ><ProductGrid v-if="picks.data.value" :items="picks.data.value.items"
       /></StateBox>
       <div class="feature">
-        <AtPicture :id="25" alt="Yonca charm" />
+        <AtPicture id="studio" alt="Takı tasarım atölyesi" />
         <div>
-          <span>ATELIER STÜDYO</span>
+          <span>Do It Yourself</span>
           <h2>Kendi Takını Tasarla</h2>
           <NuxtLink class="btn" to="/tasarla">Tasarlamaya Başla</NuxtLink>
         </div>

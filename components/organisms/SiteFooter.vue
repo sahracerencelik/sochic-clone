@@ -1,14 +1,29 @@
 <script setup lang="ts">
 const ui = useUiStore(),
   email = ref(''),
-  menu = useCatalogStore().menu
+  menu = useCatalogStore().menu;
 function subscribe() {
-  localStorage.setItem('newsletter', email.value)
-  email.value = ''
-  ui.notify('Demo bülten kaydınız alındı.')
+  localStorage.setItem('newsletter', email.value);
+  email.value = '';
+  ui.notify('Demo bülten kaydınız alındı.');
 }
 </script>
 <template>
+  <section class="popular">
+    <h2>Popüler Kategoriler</h2>
+    <div>
+      <div v-for="c in menu.categories.slice(0, 4)" :key="c.slug">
+        <NuxtLink :to="'/kategori/' + c.slug"
+          ><strong>{{ c.name }}</strong></NuxtLink
+        ><NuxtLink
+          v-for="x in categoryLinks[c.slug]?.slice(0, 6)"
+          :key="x.label"
+          :to="sectionUrl(c.slug, x.label)"
+          >{{ x.label }}</NuxtLink
+        >
+      </div>
+    </div>
+  </section>
   <footer>
     <ServiceStrip />
     <div class="foot">
@@ -33,8 +48,7 @@ function subscribe() {
         :key="title"
         class="stack"
       >
-        <b>{{ title }}</b
-        ><NuxtLink
+        <b>{{ title }}</b><NuxtLink
           v-for="key in Object.keys(infos).slice([0, 8, 12][i], [8, 12, 23][i])"
           :key="key"
           :to="'/sayfa/' + key"

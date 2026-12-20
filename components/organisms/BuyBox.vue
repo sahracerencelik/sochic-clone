@@ -6,9 +6,11 @@ const details = ref('');
 const metal = defineModel<string>('metal', { default: '' });
 const choice = computed(() => metal.value || props.p.material);
 const colors = computed(() =>
-  props.p.material === '14 Ayar Altın'
-    ? ['14 Ayar Altın']
-    : ['Altın Kaplama', 'Gümüş', 'Rose Kaplama'],
+  ['erkek', 'aksesuar'].includes(props.p.category)
+    ? [props.p.material]
+    : props.p.material === '14 Ayar Altın'
+      ? ['14 Ayar Altın']
+      : ['Altın Kaplama', 'Gümüş', 'Rose Kaplama'],
 );
 </script>
 <template>
@@ -30,7 +32,13 @@ const colors = computed(() =>
     <p v-if="details === 'delivery'">
       1–2 iş günü içinde. <AtLink to="/sayfa/kargo">Teslimat koşulları</AtLink>
     </p>
-    <h3>Renk</h3>
+    <NuxtLink
+      class="link"
+      v-if="p.img >= 87 && p.img <= 92"
+      :to="'/tasarla?model=' + p.img"
+      >Do It Yourself · İsim veya sembol ekle</NuxtLink
+    >
+    <h3>{{ colors.length === 1 ? 'Materyal' : 'Renk' }}</h3>
     <div class="row finishes">
       <button
         v-for="c in colors"
