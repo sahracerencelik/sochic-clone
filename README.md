@@ -33,7 +33,7 @@ Sağ üstteki kullanıcı simgesinden **Demo hesabıyla devam et** düğmesini s
 | npm run preview | Daha önce npm run build ile oluşturulmuş sunucuyu API ile açar. |
 | npm run dev | Vite ile geliştirme ve Express. Yerel soket desteği gerekir. İzole test ortamında Vite soketi EPERM verdi. npm start doğrulandı. |
 | npm run check | Strict TypeScript denetimi. |
-| npm test | API çalışırken ikinci terminalde 14 Node testi. |
+| npm test | API çalışırken ikinci terminalde 17 Node testi. |
 | python tests/routes.py | npm start açıkken Python 3 ile yerel sayfa yanıtlarını tarar. Tıklama testi yapmaz. |
 
 Bağımsız derlemelerde ilk terminalde npm run api başlatın. Diğerinde npm run generate veya npm run build çalıştırın. generate statik çıktıyı, build karma SSR/SSG/CSR sürümünü üretir. İkisini art arda deniyorsanız build son komut olsun. Dinamik katalog için Express açık kalmalı. Tam uygulamayı npm start ile kullanın.
@@ -41,12 +41,12 @@ Bağımsız derlemelerde ilk terminalde npm run api başlatın. Diğerinde npm r
 ## Klasörler
 
 - pages/ altında 30 Vue dosyası, layouts/ altında default, account, auth ve checkout bulunur. error.vue 404 ve genel hata girişidir.
-- components/atoms 16 temel parça, molecules 13 bileşim ve organisms 16 etkileşimli bölüm içerir. Örnek zincir AtPrice → ProductPrice → ProductTile → ProductGrid.
+- components/atoms 16 temel parça, molecules 13 bileşim ve organisms 17 etkileşimli bölüm içerir. Örnek zincir AtPrice → ProductPrice → ProductTile → ProductGrid.
 - stores/ altında auth, cart, catalog, favorites ve ui bulunur. composables/ istek, arama beklemesi, başlık, oturum, bildirim, satın alma ve ödeme mantığını paylaşır.
 - middleware/ giriş, misafir ve dolu sepet kontrollerini yapar. types/ veri sözleşmelerini, utils/ gösterim ve bilgi içeriklerini tutar.
 - server-api/index.mjs, data/ altındaki dosyalardan 192 ürün, 12 kategori, 8 marka ve 6 örnek mağaza okur. API tabanı http://127.0.0.1:3001.
-- GET /products, /search, /suggestions, /products/:id, /products/:id/similar, /categories, /brands, /campaigns, /banners, /shops, /shops/:id, /collections, /menu. Örnek sorgu /search?q=kolye&sort=asc&page=1&limit=12.
-- assets/main.css ve public/img arayüz dosyalarıdır. Kırılımlar 720 ve 1050 px. PLAN.md, AGENTS.md, AI-LOG.md ve RAPOR.md geliştirme belgeleridir.
+- GET /products, /search, /suggestions, /products/:id, /products/:id/similar, /categories, /brands, /campaigns, /banners, /shops, /shops/:id, /collections, /menu, /facets. Örnek sorgu /search?q=kolye&sort=asc&page=1&limit=12.
+- assets/main.css, assets/storefront.css ve public/img arayüz dosyalarıdır. Kırılımlar 720 ve 1050 px. PLAN.md, AGENTS.md, AI-LOG.md ve RAPOR.md geliştirme belgeleridir.
 
 ## Sayfalar ve render seçimi
 
@@ -75,3 +75,17 @@ Varsayılan yerel demo gerçek kimlik doğrulaması sağlamaz. Veriler bu taray�
 Gerçek Firebase projesine bağlanılmadı. Bulut erişimi ve kurallar çevrimiçi sınanmadı. Google girişi yok. Yerel parola sıfırlama, iletişim ve bülten gerçek e-posta göndermez. Ürün görselleri farklı kayıtlarda tekrar kullanılır. Galeri aynı fotoğrafın tam ve yakın görünümüdür. Mağaza, tasarım, sözleşme, üyelik ve kampanya ekranları örnek içeriklidir. Özel hesap ekranlarının ve referanstaki tüm dönemsel bağlantıların birebir eşliği doğrulanmadı. Marka sosyal ağlarına veya gerçek ödeme sayfasına yönlendirme yok.
 
 Git geçmişi klasördedir. git log --oneline ile inceleyin. Commitler Codex tarafından oluşturulmuştur. Öğrenci katkısını kendi değişikliklerinizle ve gerçek test notlarınızla belgeleyin. Henüz uzak depo oluşturulmadı. Hoca onayı, özel depo erişimi ve kişisel savunma öğrenciye aittir. Demo videosu ayrıca teslim edilir.
+
+
+## V2 ve doğrulama
+
+Güncel sunum CHIC-Atelier-v2.mp4 dosyasıdır. Süresi 3 dakika 12 saniyedir. Teslim rehberi ayrıca verilir. Test sonuçları TEST-SONUCLARI.md içinde yer alır. V2 sürümünde model, hediye, materyal rengi, ölçü ve indirim filtreleri Express tarafından uygulanır. Renk ve ölçü birlikte sepet satırını belirler.
+
+### İsteğe bağlı Firebase emülatörü
+
+Kişisel Firebase hesabı gerektirmeyen emülatör modu yerel demo ve gerçek bulut bağlantısından ayrıdır. Aşağıdaki adımlar Windows cmd içindir. Önce diğer sunucuları durdurun ve temiz bir proje kopyası kullanın. Yerel .env ayarınız varsa değiştirmeyin. Java 21 ve Node 24 ile denendi.
+
+1. Birinci terminalde `npx firebase-tools@14 emulators:start --only auth,firestore --project demo-chic` çalıştırın. İlk indirmeler internet gerektirir.
+2. İkinci cmd penceresinde proje dizininde `for /f "tokens=1,* delims==" %A in (.env.emulator.example) do set "%A=%B"` çalıştırın. Sonra `npm start` komutunu girin. Bu değişkenler sadece o terminal için geçerlidir.
+3. Chromium'da yeni hesap oluşturun. Otomatik deneme için üçüncü cmd penceresinde aynı for komutunu ve ardından `python tests/firebase_demo.py` çalıştırın. Python ve Playwright kurulumunu TEST-SONUCLARI.md açıklar. Test gerçek Firebase projesi üzerinde çalıştırılmamalıdır.
+4. Emülatör kapatılınca örnek veriler silinebilir. Tüm pencerelerde Ctrl+C ile servisleri kapatıp yeni terminal açarak normal yapılandırmaya dönün.

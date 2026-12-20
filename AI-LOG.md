@@ -20,3 +20,11 @@ Araçlar Codex, ImageGen, Chromium/Playwright, Node test runner, Nuxt ve FFmpeg.
 | 14 | Tanıtım videosu oluştur | Ekranlar test oturumunda yakalandı. Açıklamalı, sessiz video 203 saniye. |
 
 Ajanın yaptığı düzeltmeler tabloda listelendi. Öğrencinin kendi inceleme ve elle düzeltme kayıtları henüz bulunmuyor.
+
+## 20 Aralık 2026 · V2
+
+15. Referans ana sayfayı, kolye listesini ve ürün detayını yan yana incele. Ana bant ve kategori alanı değişti. Özgün kampanya ve takı görselleri kullanıldı.
+16. Model, renk, ölçü ve hediye filtrelerini ekle. 17 API testi geçti. Aynı ölçüde farklı renkler ayrı sepet satırlarına taşındı.
+17. Firebase Auth ve Firestore'u iki örnek hesapla emülatörde dene. İlk çalışmada sayfa yenilenince oturum kayboldu. Firebase ve demo yükleme blokları ayrıldı, tekrar kontrolde oturum korundu. Canlı proje testi yapılmadı.
+18. Mobil Lighthouse ölçümünü iyileştir. Küçük görsel sürümleri, ön yükleme, statik sıkıştırma ve daha büyük dokunma hedefleri eklendi. Yerel performans ölçümü 70'ten 82'ye yükseldi.
+19. Karşılaştırma videosu ile raporu güncelle. Yeni 192 saniyelik video ilk sürümün yerini alır ve yerel demo kullanır.

@@ -1,12 +1,12 @@
 # CHIC Atelier • Yerel test raporu
 
-19 Aralık 2026 | Sürüm 8b03514 | Nuxt üretim sunucusu, Express ve Chromium
+20 Aralık 2026 | V2 | Nuxt üretim sunucusu, Express ve Chromium
 
-Yerel demo verileri kullanıldı. Uygulamanın kodunda değişiklik yapılmadı. İncelenen senaryoların son çalıştırmasında hata görülmedi. Tarayıcı testi yeni bir geçici profille çalışır.
+Yerel demo verileri kullanıldı. Yeni arayüz ve filtreler test edildi. İncelenen senaryoların son çalıştırmasında hata görülmedi. Tarayıcı testi yeni bir geçici profille çalışır.
 
 ## Sonuçlar
 
-- 14 API testi geçti. Katalog ve detay uçları, filtre, sıralama, sayfalama ile hatalı sorgu ve eksik kayıt yanıtları kontrol edildi.
+- 17 API testi geçti. Katalog ve detay uçları, filtre, sıralama, sayfalama ile hatalı sorgu ve eksik kayıt yanıtları kontrol edildi.
 - 312 yerel adres HTTP yanıtı verdi. Liste, ana sayfa bağlantıları ve eklenen ürün, mağaza, blog, hesap ve ödeme yollarından oluşuyor. CSR sayfalarında bu kontrol yalnızca başlangıç HTML yanıtını ölçer.
 - 16 tarayıcı kontrol grubu geçti. Birim fiyatı 1.600 TL olan iki ölçüde toplam üç kolye 4.800 TL tuttu. Tek adetli satır silinince 3.200 TL kaldı. Ekspres kargo seçildikten sonra hem özette hem sipariş detayında 3.299 TL görüldü.
 - Ana sayfa, kategori, ürün detayı ve adresler sayfası dört genişlikte yatay taşma açısından ölçüldü.
@@ -33,7 +33,7 @@ Yerel demo verileri kullanıldı. Uygulamanın kodunda değişiklik yapılmadı.
 
 ## Kapsam sınırı
 
-Testler çalışma alanındaki proje kopyasında yapıldı. Kullanıcının Windows ortamı, fiziksel mobil cihazlar, diğer tarayıcılar, canlı Firebase Auth ve Firestore kuralları sınanmadı. İkinci hesap kontrolü yalnızca arayüzde adres ve siparişlerin ayrılmasını doğrular. Referans siteyle her bağlantının ve görselin birebir eşliği bu sonuçlardan çıkarılamaz.
+Testler çalışma alanındaki proje kopyasında yapıldı. Kullanıcının Windows ortamı, fiziksel mobil cihazlar, diğer tarayıcılar, canlı Firebase Auth ve Firestore kuralları sınanmadı. İkinci hesap kontrolü kullanıcı verilerinin arayüzde ayrıldığını doğrular. Kuralların tüm ret koşulları ayrıca sınanmadı. Referans siteyle her bağlantının ve görselin birebir eşliği bu sonuçlardan çıkarılamaz.
 
 ## Tekrar çalıştırma
 
@@ -45,3 +45,11 @@ python -m playwright install chromium
 python tests/routes.py
 python tests/browser.py
 ```
+
+
+## Ek testler
+
+- python tests/variants.py ile model ve materyal rengi filtreleri ve aynı ölçüdeki iki rengin yenileme sonrası ayrı kalması doğrulandı.
+- Firebase emülatöründe tests/firebase_demo.py ile üyelik, yorum, sepet, favori, adres, sipariş ve farklı hesapla giriş kontrol edildi. Emülatör ayarı README içinde bulunur.
+- npm run check, npm run generate ve npm run build başarıyla tamamlandı.
+- Mobil Lighthouse 12, localhost:3000 ana sayfası, Chromium, yerel demo. Performans 82, erişilebilirlik 100, iyi uygulamalar 100, SEO 100. LCP 4,4 saniye. İlk performans ölçümü 70 idi. Tek bir laboratuvar çalışmasının puanları diğer cihazlarda değişebilir.

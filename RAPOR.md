@@ -1,19 +1,30 @@
-# CHIC Atelier — Kısa proje raporu
+# CHIC Atelier · Proje raporu
 
-## Hedef
+## Amaç ve mimari
 
-So CHIC örneği üzerinden bir takı mağazasında aramadan satın alma sonrasına kadar kullanıcı yolculuğunu modelledik. Özgün marka ve yapay zekâyla üretilen görseller kullanıldı. Express, herkese açık kataloğu yerel JSON dosyalarından sunuyor. Pinia sepeti, favorileri, oturumu, arayüzü ve katalog menüsünü yönetiyor.
+So CHIC örneğinde arama, filtreleme, ölçü ve renk seçimi ile sipariş takibini kapsayan bir eğitim mağazası geliştirildi. Görseller ve marka özgün üretildi. Nuxt 3 ile 30 sayfa, 4 layout, 16 atom, 13 molekül ve 17 organizma oluşturuldu. Beş Pinia store uygulama durumunu yönetiyor.
 
-## Karşılaşılan güçlükler
 
-Ürünün farklı ölçülerini aynı sepette saklamak için satırlar ürün kimliği ve ölçüyle eşleştirildi. Sipariş sırasında kayıtların bir kopyası alınarak ilerideki adres değişikliklerinin geçmiş siparişi değiştirmesi önlendi. Statik bilgi sayfalarının bir kısmı ilk derlemede ön yükleme hatası verdi. İçerik anahtarlarından tam rota listesi üretilerek eksik dosyalar giderildi.
+Express yerel JSON dosyalarından 192 ürün, 12 kategori ve 8 marka sağlıyor. Katalog SSR, bilgi sayfaları SSG, kullanıcıya özel alanlar CSR ile çalışıyor. Kullanıcı verileri için Firebase Auth ve Firestore eklendi. Yapılandırma olmadığında proje yerel demoya geçiyor.
+
+
+## Karşılaşılan sorunlar ve uygulanan düzeltmeler
+
+İlk tasarımda kategori başlığı ve filtre alanı referanstan farklıydı. Yeni sürümde kampanya, yatay kategori sırası, filtre düğmeleri ve dikey ürün galerisi yeniden düzenlendi. Farklı renklerdeki ürünlerin aynı sepet satırına eklenmesini önlemek için kimlik ve ölçüye materyal kontrolü eklendi.
+
+
+Emülatör testinde sayfa yenilendiğinde oturumun yerel demo verisiyle değiştirilmesi sorunu görüldü. İki veri kaynağının başlatılması ayrıldı ve tekrar giriş testi yapıldı. Görsel yükünün azaltılması ve statik dosyaların sıkıştırılması sonrasında yerel mobil Lighthouse performans puanı 70’ten 82’ye yükseldi. Bu puan çalışma ortamına göre değişebilir.
+
 
 ## Ajan katkısı ve doğrulama
 
-Codex uygulamayı, örnek verileri ve testleri oluşturdu. Görsel üretim aracı ürün fotoğraflarını sağladı. İlk biçimlendirme sonrası şablon derlemesi sorun çıkardı. Derleyici çıktısı ve tarayıcı konsolu birlikte incelendi. Yerel soket engeli nedeniyle üretim sunucusuyla başlatma komutu eklendi.
+Codex kaynak kodunu, örnek kataloğu, belgeleri ve otomatik testleri hazırladı. Görsel üretim aracı kampanya ve ürün fotoğraflarını oluşturdu. İlk çıktılarda eksik statik yollar ve oturum hatası vardı. Derleme, TypeScript denetimi ve tarayıcı testleriyle bu sorunlar bulundu ve düzeltildi.
 
-14 API testi ve 312 yerel sayfa isteği kontrol edildi. Tarayıcıda arama, filtreleme, sayfalama, hızlı önizleme, kayıt, adres, yorum, favori ve örnek sipariş denendi. Video gerçek test ekranlarından oluşturuldu.
 
-## Kalan çalışmalar
+17 API testi ve 312 yerel rota kontrolü geçti. Chromium ile satın alma, hatalı girişler, varyantlar, mobil menü ve dört ekran genişliği kontrol edildi. İki hesapla Firebase emülatöründe veri kalıcılığı sınandı.
 
-Firebase eklentisi ve erişim kuralları hazırlandı. Canlı proje yapılandırması ve kullanıcılar arası erişim testi gerekiyor. Referansın kapalı hesap sayfaları ve tüm dönemsel içerikleri doğrulanamadı. Ürün fotoğrafları bazı modellerde tekrar kullanılıyor. Kodun öğrenci tarafından incelenmesi ve sözlü savunma öncesi kişisel değişikliklerin belgelenmesi gerekiyor.
+
+## Sınırlar
+
+Canlı Firebase projesinin bağlantısı, öğrenciye ait depo erişimi ve özel hesap ekranlarının birebir benzerliği doğrulanmadı. Bazı görseller farklı kayıtlarda tekrar kullanılıyor. Sipariş ve kargo simülasyondur. Gerçek ödeme alınmaz.
+
