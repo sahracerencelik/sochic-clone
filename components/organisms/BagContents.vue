@@ -5,7 +5,7 @@ const cart = useCartStore()
   <div class="stack" v-if="cart.count">
     <BagLine
       v-for="(x, i) in cart.items"
-      :key="x.product.id + x.size"
+      :key="x.product.id + x.product.material + x.size"
       :line="x"
       @remove="cart.items.splice(i, 1)"
       @change="x.qty = $event"

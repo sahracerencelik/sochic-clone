@@ -4,8 +4,8 @@ export function usePurchase(p: Product) {
     qty = ref(1),
     ui = useUiStore(),
     cart = useCartStore()
-  function add() {
-    cart.add(p, size.value, qty.value)
+  function add(material = p.material) {
+    cart.add({ ...p, material }, size.value, qty.value)
     ui.panel = 'cart'
   }
   return { size, qty, add }

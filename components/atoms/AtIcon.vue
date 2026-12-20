@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import {
   ShoppingBag,
+  ChevronDown, CreditCard, Store, ZoomIn,
   Heart,
   Search,
   UserRound,
@@ -23,6 +24,7 @@ import {
 } from 'lucide-vue-next'
 const icons = {
   ShoppingBag,
+  ChevronDown, CreditCard, Store, ZoomIn,
   Heart,
   Search,
   UserRound,

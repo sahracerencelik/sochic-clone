@@ -7,7 +7,7 @@ export const useCartStore = defineStore('cart', () => {
   )
   function add(product: Product, size: string, qty = 1) {
     const line = items.value.find(
-      (x) => x.product.id === product.id && x.size === size,
+      (x) => x.product.id === product.id && x.product.material === product.material && x.size === size,
     )
     if (line) line.qty += qty
     else items.value.push({ product, size, qty })

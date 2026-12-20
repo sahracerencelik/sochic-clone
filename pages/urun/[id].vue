@@ -1,54 +1,31 @@
 <script setup lang="ts">
-import type { Product } from '~/types'
+import type { Product } from '~/types';
 const id = String(useRoute().params.id),
-  zoom = ref(false)
+  metal = ref('');
 const {
   data: p,
   error,
   pending,
   refresh,
-} = await useApi<Product>('/products/' + id)
-if (error.value?.statusCode === 404) throw createError({ statusCode: 404 })
-const similar = await useApi<Product[]>('/products/' + id + '/similar')
-useTitle(() => p.value?.name || 'Ürün')
+} = await useApi<Product>('/products/' + id);
+if (error.value?.statusCode === 404) throw createError({ statusCode: 404 });
+const similar = await useApi<Product[]>('/products/' + id + '/similar');
+useTitle(() => p.value?.name || 'Ürün');
 </script>
 <template>
-  <div class="wrap">
+  <div class="wrap detail-page">
     <StateBox :busy="pending" :failed="!!error" @retry="refresh()"
       ><template v-if="p"
         ><Breadcrumbs :title="p.name" />
         <div class="split">
-          <div>
-            <button
-              class="gallery"
-              aria-label="Yakınlaştır"
-              @click="zoom = !zoom"
-            >
-              <AtPicture
-                :class="{
-                  zoom,
-                  silver: p.material === 'Gümüş',
-                  rose: p.material === 'Rose Kaplama',
-                }"
-                :id="p.img"
-                :alt="p.name"
-              />
-            </button>
-            <div class="row thumbs">
-              <button aria-label="Tam görünüm" @click="zoom = false">
-                <AtPicture :id="p.img" alt="Tam" /></button
-              ><button aria-label="Detay" @click="zoom = true">
-                <AtPicture :id="p.img" class="zoom" alt="Detay" />
-              </button>
-            </div>
-          </div>
+          <ProductGallery :p="p" :metal="metal || p.material" />
           <div class="stack">
-            <BuyBox :p="p" />
-            <details open>
-              <summary>Ürün Özellikleri</summary>
+            <BuyBox :p="p" v-model:metal="metal" />
+            <details>
+              <summary>Ürün Açıklaması</summary>
               <p>
-                {{ p.name }} • {{ p.material }}. Özel kutusunda sunulur. Parfüm
-                ve su ile temastan koruyun.
+                {{ p.name }} • {{ metal || p.material }}. Özel kutusunda
+                sunulur. Parfüm ve su ile temastan koruyun.
               </p>
             </details>
             <details>

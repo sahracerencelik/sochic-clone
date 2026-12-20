@@ -12,7 +12,7 @@ const id = useRoute().params.id,
     <p>{{ o.address.name }}, {{ o.address.street }}, {{ o.address.city }}</p>
     <BagLine
       v-for="x in o.items"
-      :key="x.product.id + x.size"
+      :key="x.product.id + x.product.material + x.size"
       :line="x"
       readonly
     /><b>Toplam {{ money(o.total) }}</b
