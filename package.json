@@ -9,8 +9,8 @@
     "generate": "nuxt generate",
     "check": "nuxt typecheck",
     "test": "node --test tests/*.mjs",
-    "preview": "concurrently -k \"npm run api\" \"node .output/server/index.mjs\"",
-    "start": "concurrently -k \"npm run api\" \"npm run build && node .output/server/index.mjs\""
+    "preview": "concurrently -k \"npm run api\" \"node --env-file-if-exists=.env .output/server/index.mjs\"",
+    "start": "concurrently -k \"npm run api\" \"npm run build && node --env-file-if-exists=.env .output/server/index.mjs\""
   },
   "dependencies": {
     "@pinia/nuxt": "^0.11.0",
