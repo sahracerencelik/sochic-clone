@@ -1,30 +1,27 @@
 # CHIC Atelier · Proje raporu
 
-## Amaç ve mimari
+Sahra Ceren Çelik · Web Programlama · V3.1 · 22 Aralık 2026
 
-So CHIC örneğinde arama, filtreleme, ölçü ve renk seçimi ile sipariş takibini kapsayan bir eğitim mağazası geliştirildi. Görseller ve marka özgün üretildi. Nuxt 3 ile 31 sayfa, 4 layout, 17 atom, 13 molekül ve 18 organizma oluşturuldu. Beş Pinia store uygulama durumunu yönetiyor.
+## Amaç ve teknik yapı
 
+So CHIC’in alışveriş akışını örnek alan bu eğitim projesinde kullanıcılar takı arayabilir, seçimlerini filtreleyebilir ve kişiselleştirdikleri ürünleri sipariş edebilir. Marka ve görseller özgün olarak üretildi. Ödeme ve kargo işlemleri simüle edildi.
 
-Express yerel JSON dosyalarından 217 ürün, 12 kategori ve 8 marka sağlıyor. Katalog SSR, bilgi sayfaları SSG, kullanıcıya özel alanlar CSR ile çalışıyor. Kullanıcı verileri için Firebase Auth ve Firestore eklendi. Yapılandırma olmadığında proje yerel demoya geçiyor.
+Nuxt 3, Vue 3 ve TypeScript ile geliştirilen uygulamada 31 sayfa, 4 yerleşim ve 5 Pinia deposu bulunuyor. Express, yerel JSON dosyalarından 217 ürün, 12 kategori ve 8 marka sunuyor. Katalog sunucuda, bilgi sayfaları derleme sırasında, hesaba özel ekranlar tarayıcıda oluşturuluyor.
 
+## Karşılaşılan sorunlar ve çözümler
 
-## Karşılaşılan sorunlar ve uygulanan düzeltmeler
+İlk sürümde tüm kategoriler aynı menüyü açıyordu. Kategoriye özgü dokuz menü ve 116 alt bağlantı tanımlandı. V3.1’de sıralama ve filtreleme tek panelde toplandı. Kullanıcı birden fazla materyal seçtiğinde Express, filtreleri uygulamadan önce kaç ürünün listeleneceğini hesaplıyor.
 
-V3 ile ortak menü yerine kategoriye göre açılan dokuz menü ve 116 alt bağlantı oluşturuldu. Erkek ürünleri, favoriler ve dört aşamalı kişiselleştirme yenilendi. Farklı renklerdeki ürünlerin aynı sepet satırına eklenmesini önlemek için kimlik ve ölçüye materyal kontrolü eklendi.
+İlk kayıt denemesinde profil açıldı ancak Firebase Authentication’da kullanıcı oluşmadı. Sunucu .env dosyasını okumadığı için uygulama yerel demo modunda kalmıştı. Başlatma komutlarına --env-file-if-exists=.env eklendi. Yeni hesapla yapılan denemede kullanıcı ve altı Firestore koleksiyonu konsolda görüldü.
 
+## Yapay zekânın katkısı ve sınırlamaları
 
-V2 emülatör testinde sayfa yenilendiğinde oturumun yerel demo verisiyle değiştirilmesi sorunu görüldü. İki veri kaynağının başlatılması ayrıldı ve tekrar giriş testi yapıldı. Görsel yükünün azaltılması ve statik dosyaların sıkıştırılması sonrasında yerel mobil Lighthouse performans puanı 70’ten 82’ye yükseldi. Bu puan çalışma ortamına göre değişebilir.
+Codex bileşenleri, örnek kataloğu, API uçlarını ve otomatik testleri hazırladı. İlk çıktıda erkek ürünleriyle görseller uyuşmadı ve kişiselleştirme ekranı yalnızca charm seçimi sundu. Öğrencinin referans siteyle karşılaştırması üzerine erkek kataloğu yenilendi. Tasarım akışına model, isim, sembol ve ölçü seçenekleri eklendi.
 
+Öğrenci Firebase projesini yapılandırdı, kayıt sorununu terminal çıktılarıyla takip etti, düzeltmeyi uyguladı ve iki hesapla test yaptı. Kaynak kodunu Git geçmişini koruyarak özel GitHub deposuna yükledi.
 
-## Ajan katkısı ve doğrulama
+## Testler ve değerlendirme
 
-Codex kaynak kodunu, örnek kataloğu, belgeleri ve otomatik testleri hazırladı. Görsel üretim aracı kampanya ve ürün fotoğraflarını oluşturdu. İlk çıktılarda eksik statik yollar ve oturum hatası vardı. Derleme, TypeScript denetimi ve tarayıcı testleriyle bu sorunlar bulundu ve düzeltildi.
+Yerel ortamda 21 API testi ve 454 adres kontrolü geçti. Adres kontrolü, sayfaların yanıt verdiğini ölçtü. Chromium testleri arama, çoklu filtreleme, ürün seçenekleri, sepet ve sipariş adımlarını ayrıca sınadı.
 
-
-19 API testi ve 454 yerel rota kontrolü geçti. Chromium ile satın alma, hatalı girişler, varyantlar, mobil menü ve dört ekran genişliği kontrol edildi. Önceki sürümde Firebase emülatörü iki hesapla sınandı.
-
-
-## Sınırlar
-
-Canlı Firebase projesinin bağlantısı, öğrenciye ait depo erişimi ve özel hesap ekranlarının birebir benzerliği doğrulanmadı. Bazı görseller farklı kayıtlarda tekrar kullanılıyor. Sipariş ve kargo simülasyondur. Gerçek ödeme alınmaz.
-
+Canlı Firebase projesinde favoriler ve sepet yeniden girişten sonra korundu. Adres, yorum ve sipariş kaydı denendi. İkinci hesapta ilk hesabın verileri arayüzde görünmedi. Firestore kurallarının başka bir kullanıcının doğrudan erişim isteğini reddettiği ayrıca doğrulanmalıdır.
