@@ -2,9 +2,14 @@
 
 **Web Programlama dönem projesi · Sahra Ceren Çelik**
 
-CHIC Atelier, [So CHIC](https://www.sochic.com/) örnek alınarak geliştirilen bir takı mağazasıdır. Bu site, aynı alışveriş akışında çoklu filtreleme, ölçü ve kaplama seçimi, kişiselleştirme ve sipariş takibini incelemek için seçildi. Proje eğitim amaçlıdır. Ürünler, fiyatlar ve mağazalar örnektir. Ödeme ve kargo simüle edilir.
+Bu projede [So CHIC](https://www.sochic.com/) web sitesini
+referans alarak bir e-ticaret sitesi geliştirdim. Projede ürün
+filtreleme, favorilere ekleme, sepet yönetimi, ürün
+kişiselleştirme ve sipariş takibi gibi özellikler bulunmaktadır.
 
-[Proje raporu](RAPOR.pdf) · [Test sonuçları](TEST-SONUCLARI.md) · [Ajan kullanım günlüğü](AI-LOG.md) · [Geliştirme kuralları](AGENTS.md)
+Proje eğitim amaçlı geliştirilmiştir. Ürünler ve fiyatlar örnek
+verilerden oluşmaktadır. Gerçek ödeme ve kargo işlemleri
+yapılmamaktadır.
 
 ## Hızlı kurulum
 
@@ -138,20 +143,33 @@ npm start
 
 Üçüncü PowerShell terminalinde aynı dört ortam değişkenini tanımlayın ve `python tests/firebase_demo.py` çalıştırın. Bu test yalnızca emülatör içindir. Test sonrasında ilgili terminalleri kapatın.
 
-### Doğrulama durumu ve sınırlar
+### Test Sonuçları ve Kısıtlamalar
 
-- Yerel testlerde 21 API testi ve 454 adres kontrolü geçti. Adres taraması HTTP yanıtlarını ölçer. Tarayıcı testleri kullanıcı etkileşimlerini ayrı olarak sınar.
-- Öğrenci kendi Firebase projesinde hesap oluşturmayı, altı koleksiyona kaydı, sepet ve favorilerin yeniden girişte korunmasını, adres, sipariş ve yorum işlemlerini doğruladı. İkinci hesapta ilk kullanıcının kayıtları arayüzde görünmedi.
-- Firestore kurallarının başka bir kullanıcının doğrudan okuma isteğini reddettiği henüz ayrıca doğrulanmadı. Ödeme ve sipariş tutarları eğitim amaçlıdır. Gerçek ticari işlem yapılmaz.
-- Bazı görseller tekrar kullanılmaktadır. Kişiselleştirme ön izlemesi temsilidir. Referansın dönemsel bağlantıları ve özel hesap sayfalarının birebir eşliği doğrulanmadı. Bülten ve iletişim formları gerçek e-posta göndermez.
-
-## Geliştirme süreci ve teslim
+- 21 API testi ve 454 adres kontrolü başarıyla tamamlandı.
+- Kendi Firebase projem üzerinden üyelik oluşturma, giriş yapma,
+  sepet, favoriler, adres, sipariş ve yorum işlemlerini test ettim.
+- Çıkış yapıp tekrar giriş yaptığımda kullanıcı verilerinin
+  korunduğunu kontrol ettim.
+- Farklı bir hesapla giriş yaptığımda önceki kullanıcıya ait
+  verilerin arayüzde görüntülenmediğini doğruladım.
+- Firestore güvenlik kurallarının farklı kullanıcılardan gelen
+  doğrudan okuma isteklerini engelleme durumu ayrıca test edilmedi.
+- Bazı ürünlerde aynı görseller kullanılmıştır.
+- Ürün kişiselleştirme ön izlemesi temsilidir.
+- Referans sitenin dönemsel bağlantıları ve üyelik gerektiren
+  sayfaları birebir karşılaştırılmamıştır.
+- Bülten ve iletişim formları gerçek e-posta göndermemektedir.
 
 ## Yapay Zekâ Kullanımı
 
-Projenin geliştirilmesi sürecinde kaynak kodu oluşturma, test ve dokümantasyon çalışmalarında OpenAI Codex'ten yararlanılmıştır.
+Projeyi geliştirirken kod yazma, test ve dokümantasyon
+aşamalarında OpenAI Codex'ten destek aldım.
 
-Referans web sitesinin incelenmesi, arayüz karşılaştırmaları, eksikliklerin tespit edilmesi, Firebase kurulumu ve yapılandırılması, canlı ortam testleri, sunucu başlangıç hatasının giderilmesi ve projenin GitHub'a aktarılması tarafımdan gerçekleştirilmiştir.
+Referans siteyi inceleyerek kendi projemle karşılaştırdım
+ve eksiklikleri belirledim. Firebase kurulumunu ve
+yapılandırmasını yaptım. Canlı ortamda kullanıcı işlemlerini
+test ettim. Sunucunun başlatılması sırasında karşılaştığım
+hatayı düzelttim ve projeyi GitHub'a yükledim.
 
 ## Proje Dokümanları
 
