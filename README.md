@@ -147,9 +147,16 @@ npm start
 
 ## Geliştirme süreci ve teslim
 
-Codex kaynak kodu, test ve belge üretiminde kullanıldı. Öğrenci arayüzü referansla karşılaştırdı, eksikleri belirledi, Firebase kurulumunu ve canlı testleri gerçekleştirdi, sunucu başlangıç düzeltmesini uyguladı ve GitHub'a aktardı.
+## Yapay Zekâ Kullanımı
 
-- [Özel GitHub deposu](https://github.com/sahracerencelik/sochic-clone) · Görüntülemek için depo erişimi gerekir.
-- [Kısa rapor](RAPOR.pdf) · [Markdown sürümü](RAPOR.md)
-- [Plan](PLAN.md) · [Ajan kullanım günlüğü](AI-LOG.md) · [Test sonuçları](TEST-SONUCLARI.md)
-- `CHIC-Atelier-v3.1.mp4` · 4 dakika 32 saniyelik karşılaştırmalı tanıtım videosu ayrı dosyadır.
+Projenin geliştirilmesi sürecinde kaynak kodu oluşturma, test ve dokümantasyon çalışmalarında OpenAI Codex'ten yararlanılmıştır.
+
+Referans web sitesinin incelenmesi, arayüz karşılaştırmaları, eksikliklerin tespit edilmesi, Firebase kurulumu ve yapılandırılması, canlı ortam testleri, sunucu başlangıç hatasının giderilmesi ve projenin GitHub'a aktarılması tarafımdan gerçekleştirilmiştir.
+
+## Proje Dokümanları
+
+- [Proje Raporu (PDF)](RAPOR.pdf)
+- [Proje Raporu (Markdown)](RAPOR.md)
+- [Proje Planı](PLAN.md)
+- [Yapay Zekâ Kullanım Günlüğü](AI-LOG.md)
+- [Test Sonuçları](TEST-SONUCLARI.md)
